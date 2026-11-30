@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teeter help</title>
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(bagel-fat-one-latin-400-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff1dd,#1d1a2e);--card:light-dark(#fffaf2,#2a2540);--ink:light-dark(#2a1d14,#f6ead9);--soft:light-dark(#7a5c47,#b9a9c9);--accent:#e8492f;--line:light-dark(#f0cfa6,#3e3760)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 20px 60px}
+a{color:var(--accent)}
+.top{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;margin-bottom:24px}
+.top img{width:56px;height:56px;border-radius:14px;border:3px solid #23160e}
+.top b{font:400 34px/1 "Bagel Fat One",system-ui,sans-serif}
+h1{font:400 40px/1.1 "Bagel Fat One",system-ui,sans-serif;margin:0 0 20px}
+details{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 18px;margin:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 2px}
+footer{margin-top:40px;color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<a class="top" href="./"><img src="icon-192.png" alt=""><b>Teeter</b></a>
+<h1>Help</h1>
+<details open><summary>How do I play?</summary><p>Drag left and right to aim the next object, use the arrows to rotate it, and let go to drop. Stack all 8 objects and keep the tower standing for 5 seconds. You get 3 tries, and your best height counts.</p></details>
+<details><summary>When does a new puzzle come out?</summary><p>At midnight your time. Everyone gets the same 8 objects that day. Mondays are the easiest and weekends are the hardest.</p></details>
+<details><summary>Is every puzzle actually possible?</summary><p>Yes. Every day was played by a test bot before it went into the schedule, and it can always be finished. Hard days usually need you to rotate pieces and balance against the tilt.</p></details>
+<details><summary>Why isn't my tower on the leaderboard?</summary><p>Only finished towers count, and every tower is replayed in the physics engine before it's shown. If a tower glitched or was edited, it won't pass the replay.</p></details>
+<details><summary>How do I turn off the sound?</summary><p>Tap the speaker button next to the Teeter title.</p></details>
+<details><summary>Something's broken</summary><p>Open an issue on the <a href="https://github.com/trainormailloux/teeter/issues">Teeter GitHub page</a> with your device, the puzzle number, and what happened.</p></details>
+<footer><a href="./">Play Teeter</a> · <a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
