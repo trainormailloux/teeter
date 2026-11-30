@@ -6,9 +6,9 @@
   "theme": "Garage sale",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 54,
+  "clearRate": 58,
   "centerOk": true,
-  "botHeight": 90,
+  "botHeight": 94,
   "objects": [
    "plank",
    "crate",
@@ -17,7 +17,7 @@
    "dumbbell",
    "brick",
    "shoebox",
-   "plank"
+   "bracket"
   ],
   "rerolls": 2
  },
@@ -72,18 +72,18 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 87,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 72,
   "objects": [
+   "crate",
    "plank",
-   "crate",
-   "mug",
    "brick",
-   "rollingpin",
+   "paintcan",
+   "mug",
    "crate",
-   "tire",
-   "plank"
+   "plank",
+   "brick"
   ],
   "rerolls": 15
  },
@@ -92,22 +92,22 @@
   "date": "2026-12-05",
   "weekday": "Sat",
   "theme": "Garage sale",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 82,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 46,
+  "centerOk": true,
+  "botHeight": 67,
   "objects": [
-   "bracket",
    "crate",
-   "paintcan",
+   "skateboard",
    "plank",
-   "cheese",
-   "cone",
-   "tire",
-   "paintcan"
+   "brick",
+   "paintcan",
+   "amp",
+   "shoebox",
+   "crate"
   ],
-  "rerolls": 4
+  "rerolls": 11
  },
  {
   "day": 6,
@@ -116,20 +116,20 @@
   "theme": "Garage sale",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 115,
+  "botHeight": 175,
   "objects": [
-   "cone",
-   "tire",
+   "lantern",
    "paintcan",
-   "bracket",
-   "spike",
    "amp",
-   "cone",
-   "can"
+   "amp",
+   "can",
+   "plank",
+   "shoebox",
+   "plank"
   ],
-  "rerolls": 9
+  "rerolls": 7
  },
  {
   "day": 7,
@@ -246,22 +246,22 @@
   "date": "2026-12-12",
   "weekday": "Sat",
   "theme": "Kitchen week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 64,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 95,
   "objects": [
+   "book",
+   "rollingpin",
    "mug",
-   "shoebox",
+   "brick",
    "toaster",
-   "watermelon",
-   "pan",
-   "egg",
-   "crate",
-   "mug"
+   "toaster",
+   "book",
+   "cheese"
   ],
-  "rerolls": 2
+  "rerolls": 12
  },
  {
   "day": 13,
@@ -270,20 +270,20 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 74,
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 67,
   "objects": [
-   "toaster",
-   "toaster",
-   "egg",
+   "book",
    "rollingpin",
-   "plank",
    "can",
-   "pan",
-   "teapot"
+   "mug",
+   "toaster",
+   "crate",
+   "rollingpin",
+   "toaster"
   ],
-  "rerolls": 5
+  "rerolls": 22
  },
  {
   "day": 14,
@@ -336,20 +336,20 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 94,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 59,
   "objects": [
-   "teddy",
+   "gift",
+   "brick",
    "tissue",
-   "book",
+   "gift",
+   "tissue",
    "log",
    "pillow",
-   "book",
-   "tissue",
-   "teapot"
+   "log"
   ],
-  "rerolls": 35
+  "rerolls": 17
  },
  {
   "day": 17,
@@ -358,20 +358,20 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 63,
+  "botHeight": 99,
   "objects": [
-   "tissue",
-   "tissue",
-   "plank",
    "gift",
+   "tissue",
    "gift",
+   "tissue",
    "log",
-   "pinecone",
-   "pillow"
+   "brick",
+   "candle",
+   "pinecone"
   ],
-  "rerolls": 6
+  "rerolls": 22
  },
  {
   "day": 18,
@@ -380,42 +380,42 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 54,
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 80,
   "objects": [
-   "teddy",
-   "candle",
-   "pinecone",
-   "log",
+   "book",
    "gift",
    "tissue",
    "tissue",
-   "log"
+   "gift",
+   "log",
+   "candle",
+   "teapot"
   ],
-  "rerolls": 38
+  "rerolls": 26
  },
  {
   "day": 19,
   "date": "2026-12-19",
   "weekday": "Sat",
   "theme": "Holiday wrapping",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 33,
   "centerOk": false,
-  "botHeight": 81,
+  "botHeight": 84,
   "objects": [
-   "gift",
-   "teapot",
-   "teddy",
    "candle",
    "brick",
    "gift",
+   "gift",
    "pillow",
-   "pillow"
+   "log",
+   "tissue",
+   "tissue"
   ],
-  "rerolls": 13
+  "rerolls": 21
  },
  {
   "day": 20,
@@ -424,20 +424,20 @@
   "theme": "Holiday wrapping",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 57,
+  "botHeight": 107,
   "objects": [
-   "log",
+   "pillow",
    "gift",
-   "candle",
-   "pinecone",
-   "candle",
+   "log",
+   "log",
+   "plank",
+   "gift",
    "tissue",
-   "teddy",
-   "globe"
+   "crate"
   ],
-  "rerolls": 4
+  "rerolls": 3
  },
  {
   "day": 21,
@@ -446,11 +446,11 @@
   "theme": "Cabin by the fire",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 58,
+  "clearRate": 79,
   "centerOk": true,
-  "botHeight": 98,
+  "botHeight": 66,
   "objects": [
-   "plank",
+   "log",
    "gift",
    "tissue",
    "cooler",
@@ -554,22 +554,22 @@
   "date": "2026-12-26",
   "weekday": "Sat",
   "theme": "Cabin by the fire",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 119,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
+  "centerOk": true,
+  "botHeight": 230,
   "objects": [
    "shoebox",
-   "tissue",
+   "plank",
    "cooler",
+   "shoebox",
+   "book",
    "candle",
-   "log",
-   "pinecone",
-   "pinecone",
-   "pan"
+   "gift",
+   "teapot"
   ],
-  "rerolls": 12
+  "rerolls": 29
  },
  {
   "day": 27,
@@ -578,20 +578,20 @@
   "theme": "Cabin by the fire",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 97,
+  "botHeight": 55,
   "objects": [
-   "crate",
-   "pinecone",
-   "candle",
-   "pan",
-   "log",
-   "log",
    "plank",
-   "tissue"
+   "book",
+   "plank",
+   "cooler",
+   "lantern",
+   "book",
+   "tissue",
+   "candle"
   ],
-  "rerolls": 2
+  "rerolls": 3
  },
  {
   "day": 28,
@@ -708,22 +708,22 @@
   "date": "2027-01-02",
   "weekday": "Sat",
   "theme": "New Year clean-out",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 33,
   "centerOk": false,
-  "botHeight": 64,
+  "botHeight": 93,
   "objects": [
-   "lantern",
-   "skateboard",
-   "teddy",
-   "paper",
-   "cheese",
-   "crate",
-   "beachball",
-   "lunchbox"
+   "brick",
+   "gift",
+   "book",
+   "plank",
+   "dice",
+   "candle",
+   "cooler",
+   "flipflop"
   ],
-  "rerolls": 2
+  "rerolls": 9
  },
  {
   "day": 34,
@@ -732,20 +732,20 @@
   "theme": "New Year clean-out",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 54,
+  "botHeight": 90,
   "objects": [
-   "surfboard",
-   "log",
-   "rollingpin",
-   "teapot",
-   "paper",
+   "cheese",
+   "candle",
+   "paintcan",
+   "crate",
    "shoebox",
-   "watermelon",
-   "can"
+   "paintcan",
+   "pillow",
+   "plank"
   ],
-  "rerolls": 4
+  "rerolls": 14
  },
  {
   "day": 35,
@@ -754,16 +754,16 @@
   "theme": "Training week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 100,
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 218,
+  "botHeight": 168,
   "objects": [
    "shoebox",
    "shoebox",
    "crate",
    "crate",
    "brick",
-   "plank",
+   "spike",
    "dumbbell",
    "brick"
   ],
@@ -798,20 +798,20 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 33,
   "centerOk": false,
-  "botHeight": 149,
+  "botHeight": 56,
   "objects": [
-   "basketball",
+   "shoebox",
    "dumbbell",
-   "plank",
-   "shoebox",
-   "shoebox",
-   "crate",
    "brick",
-   "skateboard"
+   "skateboard",
+   "dumbbell",
+   "crate",
+   "shoebox",
+   "book"
   ],
-  "rerolls": 27
+  "rerolls": 9
  },
  {
   "day": 38,
@@ -820,20 +820,20 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 62,
+  "botHeight": 84,
   "objects": [
-   "brick",
-   "dumbbell",
-   "shoebox",
-   "shoebox",
-   "plank",
-   "tire",
+   "spike",
+   "skateboard",
    "book",
-   "dumbbell"
+   "crate",
+   "shoebox",
+   "shoebox",
+   "skateboard",
+   "crate"
   ],
-  "rerolls": 14
+  "rerolls": 1
  },
  {
   "day": 39,
@@ -842,42 +842,42 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 92,
+  "botHeight": 108,
   "objects": [
-   "dumbbell",
-   "dumbbell",
    "plank",
-   "shoebox",
    "skateboard",
+   "crate",
    "brick",
-   "basketball",
-   "book"
+   "dumbbell",
+   "brick",
+   "shoebox",
+   "shoebox"
   ],
-  "rerolls": 36
+  "rerolls": 2
  },
  {
   "day": 40,
   "date": "2027-01-09",
   "weekday": "Sat",
   "theme": "Training week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 70,
+  "botHeight": 103,
   "objects": [
    "skateboard",
-   "soccer",
-   "soccer",
-   "shoebox",
-   "skateboard",
    "book",
+   "crate",
+   "dumbbell",
    "shoebox",
-   "football"
+   "shoebox",
+   "dumbbell",
+   "brick"
   ],
-  "rerolls": 1
+  "rerolls": 3
  },
  {
   "day": 41,
@@ -886,20 +886,20 @@
   "theme": "Training week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 61,
+  "botHeight": 105,
   "objects": [
-   "shoebox",
-   "soccer",
-   "spike",
-   "tire",
    "dumbbell",
-   "plank",
    "spike",
-   "shoebox"
+   "brick",
+   "shoebox",
+   "shoebox",
+   "brick",
+   "spike",
+   "skateboard"
   ],
-  "rerolls": 1
+  "rerolls": 10
  },
  {
   "day": 42,
@@ -930,16 +930,16 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
-  "centerOk": false,
-  "botHeight": 67,
+  "clearRate": 75,
+  "centerOk": true,
+  "botHeight": 94,
   "objects": [
    "tissue",
    "book",
    "mug",
    "lunchbox",
    "book",
-   "plank",
+   "laptop",
    "lunchbox",
    "mug"
   ],
@@ -952,20 +952,20 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 88,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 67,
   "objects": [
-   "mug",
-   "mug",
-   "tissue",
-   "brick",
-   "lamp",
+   "laptop",
    "lunchbox",
-   "tissue",
-   "lamp"
+   "book",
+   "laptop",
+   "mug",
+   "book",
+   "mug",
+   "paper"
   ],
-  "rerolls": 17
+  "rerolls": 4
  },
  {
   "day": 45,
@@ -996,18 +996,18 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": true,
-  "botHeight": 72,
+  "clearRate": 33,
+  "centerOk": false,
+  "botHeight": 129,
   "objects": [
+   "brick",
+   "lunchbox",
    "mug",
-   "laptop",
-   "lamp",
-   "book",
-   "laptop",
-   "book",
+   "paper",
    "mug",
-   "lamp"
+   "book",
+   "book",
+   "paper"
   ],
   "rerolls": 8
  },
@@ -1016,20 +1016,20 @@
   "date": "2027-01-16",
   "weekday": "Sat",
   "theme": "Back to the office",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 4,
-  "centerOk": false,
-  "botHeight": 133,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 46,
+  "centerOk": true,
+  "botHeight": 110,
   "objects": [
+   "book",
+   "mug",
+   "tissue",
+   "paper",
    "book",
    "tissue",
    "mug",
-   "lamp",
-   "plank",
-   "bracket",
-   "paper",
-   "mug"
+   "lamp"
   ],
   "rerolls": 3
  },
@@ -1040,20 +1040,20 @@
   "theme": "Back to the office",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 67,
+  "botHeight": 171,
   "objects": [
-   "book",
-   "mug",
-   "bracket",
+   "plank",
    "paper",
    "mug",
-   "lamp",
-   "lamp",
-   "crate"
+   "mug",
+   "shoebox",
+   "book",
+   "tissue",
+   "lamp"
   ],
-  "rerolls": 1
+  "rerolls": 21
  },
  {
   "day": 49,
@@ -1106,20 +1106,20 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 114,
+  "botHeight": 106,
   "objects": [
-   "dice",
-   "skateboard",
-   "plank",
    "lunchbox",
+   "skateboard",
+   "pillow",
    "amp",
-   "lunchbox",
-   "skateboard",
-   "duck"
+   "amp",
+   "toycar",
+   "crate",
+   "lunchbox"
   ],
-  "rerolls": 25
+  "rerolls": 3
  },
  {
   "day": 52,
@@ -1150,42 +1150,42 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 58,
+  "botHeight": 114,
   "objects": [
-   "pillow",
-   "toycar",
-   "amp",
    "dice",
+   "brick",
    "pillow",
-   "toycar",
-   "dice",
-   "duck"
+   "book",
+   "skateboard",
+   "pillow",
+   "lunchbox",
+   "lunchbox"
   ],
-  "rerolls": 9
+  "rerolls": 30
  },
  {
   "day": 54,
   "date": "2027-01-23",
   "weekday": "Sat",
   "theme": "Kids' room",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 119,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
+  "centerOk": true,
+  "botHeight": 89,
   "objects": [
+   "skateboard",
+   "skateboard",
+   "pillow",
    "amp",
    "dice",
-   "teddy",
-   "toycar",
-   "book",
-   "pillow",
-   "teddy",
-   "toycar"
+   "brick",
+   "amp",
+   "dice"
   ],
-  "rerolls": 1
+  "rerolls": 11
  },
  {
   "day": 55,
@@ -1194,20 +1194,20 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 4,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 97,
+  "botHeight": 76,
   "objects": [
-   "lunchbox",
-   "teddy",
-   "teddy",
-   "dice",
    "toycar",
    "skateboard",
-   "skateboard",
-   "plank"
+   "amp",
+   "crate",
+   "dice",
+   "toycar",
+   "book",
+   "pillow"
   ],
-  "rerolls": 1
+  "rerolls": 3
  },
  {
   "day": 56,
@@ -1260,20 +1260,20 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 59,
+  "botHeight": 145,
   "objects": [
+   "log",
    "candle",
-   "bucket",
+   "shoebox",
    "cooler",
    "flipflop",
-   "surfboard",
-   "brick",
    "crate",
-   "cooler"
+   "cooler",
+   "brick"
   ],
-  "rerolls": 9
+  "rerolls": 13
  },
  {
   "day": 59,
@@ -1304,42 +1304,42 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 105,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 108,
   "objects": [
+   "crate",
+   "book",
+   "flipflop",
+   "cooler",
+   "cooler",
+   "brick",
    "surfboard",
-   "cooler",
-   "cooler",
-   "lantern",
-   "shoebox",
-   "pan",
-   "candle",
-   "flipflop"
+   "log"
   ],
-  "rerolls": 51
+  "rerolls": 5
  },
  {
   "day": 61,
   "date": "2027-01-30",
   "weekday": "Sat",
   "theme": "Summer dreaming",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 72,
+  "target": "Medium",
+  "measured": "Easy",
+  "clearRate": 92,
+  "centerOk": true,
+  "botHeight": 99,
   "objects": [
-   "watermelon",
-   "book",
-   "duck",
-   "flipflop",
-   "beachball",
+   "crate",
    "cooler",
-   "surfboard",
-   "cooler"
+   "cooler",
+   "crate",
+   "log",
+   "flipflop",
+   "book",
+   "lantern"
   ],
-  "rerolls": 14
+  "rerolls": 30
  },
  {
   "day": 62,
@@ -1348,20 +1348,20 @@
   "theme": "Summer dreaming",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 138,
+  "botHeight": 65,
   "objects": [
-   "duck",
-   "cooler",
    "plank",
+   "book",
+   "book",
+   "plank",
+   "crate",
+   "surfboard",
    "lantern",
-   "lantern",
-   "cooler",
-   "beachball",
-   "pan"
+   "cooler"
   ],
-  "rerolls": 10
+  "rerolls": 19
  },
  {
   "day": 63,
@@ -1436,20 +1436,20 @@
   "theme": "Snow day",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 86,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 77,
   "objects": [
-   "globe",
-   "gift",
-   "log",
-   "shoebox",
-   "shoebox",
+   "plank",
    "tissue",
    "gift",
-   "candle"
+   "pillow",
+   "gift",
+   "crate",
+   "tissue",
+   "pillow"
   ],
-  "rerolls": 6
+  "rerolls": 7
  },
  {
   "day": 67,
@@ -1478,22 +1478,22 @@
   "date": "2027-02-06",
   "weekday": "Sat",
   "theme": "Snow day",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 4,
-  "centerOk": false,
-  "botHeight": 72,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 96,
   "objects": [
-   "pinecone",
-   "tissue",
-   "log",
-   "pinecone",
    "candle",
    "log",
+   "shoebox",
+   "book",
+   "tissue",
    "gift",
-   "tissue"
+   "tissue",
+   "candle"
   ],
-  "rerolls": 2
+  "rerolls": 25
  },
  {
   "day": 69,
@@ -1502,20 +1502,20 @@
   "theme": "Snow day",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 66,
+  "botHeight": 64,
   "objects": [
-   "crate",
-   "teddy",
-   "gift",
-   "pillow",
-   "gift",
+   "candle",
    "log",
-   "teddy",
-   "pillow"
+   "gift",
+   "tissue",
+   "log",
+   "gift",
+   "plank",
+   "tissue"
   ],
-  "rerolls": 2
+  "rerolls": 23
  },
  {
   "day": 70,
@@ -1568,20 +1568,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 46,
   "centerOk": false,
-  "botHeight": 89,
+  "botHeight": 70,
   "objects": [
-   "egg",
-   "mug",
-   "toaster",
    "shoebox",
-   "pan",
-   "cheese",
+   "can",
    "toaster",
-   "brick"
+   "rollingpin",
+   "brick",
+   "brick",
+   "mug",
+   "toaster"
   ],
-  "rerolls": 13
+  "rerolls": 6
  },
  {
   "day": 73,
@@ -1590,20 +1590,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 38,
   "centerOk": true,
-  "botHeight": 89,
+  "botHeight": 76,
   "objects": [
-   "rollingpin",
-   "can",
+   "crate",
    "pan",
    "toaster",
-   "book",
-   "crate",
+   "can",
    "toaster",
-   "rollingpin"
+   "rollingpin",
+   "book",
+   "book"
   ],
-  "rerolls": 24
+  "rerolls": 30
  },
  {
   "day": 74,
@@ -1632,22 +1632,22 @@
   "date": "2027-02-13",
   "weekday": "Sat",
   "theme": "Kitchen week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 90,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 46,
+  "centerOk": true,
+  "botHeight": 92,
   "objects": [
    "rollingpin",
+   "crate",
    "toaster",
-   "egg",
-   "cheese",
-   "cheese",
-   "shoebox",
+   "crate",
+   "mug",
    "toaster",
-   "watermelon"
+   "pan",
+   "brick"
   ],
-  "rerolls": 3
+  "rerolls": 6
  },
  {
   "day": 76,
@@ -1656,20 +1656,20 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 86,
+  "clearRate": 21,
+  "centerOk": true,
+  "botHeight": 140,
   "objects": [
-   "crate",
-   "teapot",
-   "mug",
-   "cheese",
    "toaster",
-   "egg",
    "mug",
-   "rollingpin"
+   "mug",
+   "can",
+   "toaster",
+   "shoebox",
+   "book",
+   "cheese"
   ],
-  "rerolls": 1
+  "rerolls": 21
  },
  {
   "day": 77,
@@ -1722,20 +1722,20 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 59,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 54,
   "objects": [
-   "pan",
-   "gift",
+   "crate",
    "tissue",
    "plank",
-   "teapot",
+   "plank",
+   "cooler",
+   "crate",
    "lantern",
-   "book",
    "tissue"
   ],
-  "rerolls": 50
+  "rerolls": 9
  },
  {
   "day": 80,
@@ -1766,42 +1766,42 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 87,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 56,
   "objects": [
-   "plank",
-   "globe",
-   "globe",
-   "cooler",
-   "pillow",
+   "tissue",
    "gift",
-   "pillow",
+   "shoebox",
+   "plank",
+   "lantern",
+   "candle",
+   "shoebox",
    "tissue"
   ],
-  "rerolls": 3
+  "rerolls": 19
  },
  {
   "day": 82,
   "date": "2027-02-20",
   "weekday": "Sat",
   "theme": "Cabin by the fire",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 73,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 115,
   "objects": [
-   "tissue",
-   "globe",
-   "tissue",
-   "pillow",
    "gift",
-   "globe",
+   "tissue",
+   "log",
    "pillow",
-   "lantern"
+   "pillow",
+   "cooler",
+   "tissue",
+   "shoebox"
   ],
-  "rerolls": 3
+  "rerolls": 16
  },
  {
   "day": 83,
@@ -1810,20 +1810,20 @@
   "theme": "Cabin by the fire",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 66,
+  "clearRate": 21,
+  "centerOk": true,
+  "botHeight": 89,
   "objects": [
+   "gift",
+   "cooler",
+   "plank",
+   "gift",
    "candle",
-   "cooler",
-   "pillow",
-   "globe",
-   "pinecone",
-   "cooler",
-   "pillow",
-   "pan"
+   "log",
+   "pan",
+   "brick"
   ],
-  "rerolls": 1
+  "rerolls": 9
  },
  {
   "day": 84,
@@ -1920,16 +1920,16 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 95,
+  "clearRate": 29,
+  "centerOk": false,
+  "botHeight": 69,
   "objects": [
    "crate",
    "lunchbox",
    "mug",
    "mug",
    "lamp",
-   "plank",
+   "laptop",
    "laptop",
    "paper"
   ],
@@ -1940,22 +1940,22 @@
   "date": "2027-02-27",
   "weekday": "Sat",
   "theme": "Back to the office",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 49,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 66,
   "objects": [
+   "paper",
    "mug",
-   "tissue",
-   "bracket",
-   "plank",
    "lunchbox",
-   "bracket",
+   "lunchbox",
+   "plank",
+   "book",
    "mug",
-   "tissue"
+   "book"
   ],
-  "rerolls": 5
+  "rerolls": 2
  },
  {
   "day": 90,
@@ -2030,20 +2030,20 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 42,
   "centerOk": false,
-  "botHeight": 132,
+  "botHeight": 141,
   "objects": [
-   "skateboard",
+   "brick",
+   "spike",
    "shoebox",
    "dumbbell",
-   "brick",
+   "book",
+   "dumbbell",
    "shoebox",
-   "football",
-   "skateboard",
    "brick"
   ],
-  "rerolls": 9
+  "rerolls": 3
  },
  {
   "day": 94,
@@ -2052,20 +2052,20 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": true,
-  "botHeight": 89,
+  "clearRate": 25,
+  "centerOk": false,
+  "botHeight": 128,
   "objects": [
-   "dumbbell",
    "crate",
    "shoebox",
+   "spike",
+   "plank",
    "shoebox",
-   "skateboard",
-   "football",
-   "brick",
-   "spike"
+   "dumbbell",
+   "crate",
+   "brick"
   ],
-  "rerolls": 13
+  "rerolls": 4
  },
  {
   "day": 95,
@@ -2094,22 +2094,22 @@
   "date": "2027-03-06",
   "weekday": "Sat",
   "theme": "Training week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 101,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 82,
   "objects": [
-   "football",
+   "crate",
+   "dumbbell",
+   "book",
    "shoebox",
    "skateboard",
-   "basketball",
    "shoebox",
-   "brick",
-   "basketball",
+   "crate",
    "spike"
   ],
-  "rerolls": 3
+  "rerolls": 16
  },
  {
   "day": 97,
@@ -2118,20 +2118,20 @@
   "theme": "Training week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 69,
+  "botHeight": 98,
   "objects": [
-   "plank",
-   "soccer",
-   "shoebox",
-   "shoebox",
+   "dumbbell",
    "spike",
-   "football",
-   "soccer",
-   "spike"
+   "brick",
+   "book",
+   "skateboard",
+   "dumbbell",
+   "shoebox",
+   "shoebox"
   ],
-  "rerolls": 2
+  "rerolls": 19
  },
  {
   "day": 98,
@@ -2184,20 +2184,20 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 71,
+  "botHeight": 87,
   "objects": [
-   "dice",
-   "pillow",
-   "pillow",
    "skateboard",
+   "amp",
+   "dice",
+   "lunchbox",
    "book",
-   "amp",
-   "amp",
+   "skateboard",
+   "dice",
    "duck"
   ],
-  "rerolls": 14
+  "rerolls": 15
  },
  {
   "day": 101,
@@ -2206,20 +2206,20 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 72,
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 159,
   "objects": [
-   "skateboard",
-   "skateboard",
-   "lunchbox",
-   "crate",
-   "lunchbox",
-   "plank",
+   "pillow",
+   "amp",
+   "brick",
    "dice",
-   "teddy"
+   "dice",
+   "skateboard",
+   "amp",
+   "plank"
   ],
-  "rerolls": 40
+  "rerolls": 2
  },
  {
   "day": 102,
@@ -2248,22 +2248,22 @@
   "date": "2027-03-13",
   "weekday": "Sat",
   "theme": "Kids' room",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 99,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
+  "centerOk": true,
+  "botHeight": 86,
   "objects": [
-   "lunchbox",
-   "duck",
-   "toycar",
    "dice",
    "plank",
-   "lunchbox",
+   "amp",
+   "shoebox",
+   "amp",
+   "dice",
    "toycar",
-   "duck"
+   "lunchbox"
   ],
-  "rerolls": 4
+  "rerolls": 14
  },
  {
   "day": 104,
@@ -2272,20 +2272,20 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
+  "clearRate": 13,
+  "centerOk": true,
   "botHeight": 71,
   "objects": [
-   "plank",
-   "toycar",
-   "teddy",
+   "pillow",
    "dice",
-   "duck",
-   "crate",
    "toycar",
-   "pillow"
+   "lunchbox",
+   "skateboard",
+   "skateboard",
+   "amp",
+   "dice"
   ],
-  "rerolls": 1
+  "rerolls": 19
  },
  {
   "day": 105,
@@ -2360,20 +2360,20 @@
   "theme": "Spring cleaning",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 51,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 130,
   "objects": [
-   "laptop",
-   "lamp",
-   "bucket",
+   "dice",
    "crate",
-   "rollingpin",
-   "surfboard",
-   "lunchbox",
-   "paintcan"
+   "plank",
+   "shoebox",
+   "toaster",
+   "tissue",
+   "candle",
+   "flipflop"
   ],
-  "rerolls": 8
+  "rerolls": 3
  },
  {
   "day": 109,
@@ -2402,22 +2402,22 @@
   "date": "2027-03-20",
   "weekday": "Sat",
   "theme": "Spring cleaning",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 42,
   "centerOk": false,
-  "botHeight": 76,
+  "botHeight": 123,
   "objects": [
-   "spike",
+   "paper",
+   "amp",
+   "brick",
+   "dice",
+   "plank",
    "shoebox",
-   "tissue",
-   "dumbbell",
-   "tire",
-   "teapot",
-   "lantern",
-   "shoebox"
+   "pillow",
+   "dumbbell"
   ],
-  "rerolls": 10
+  "rerolls": 16
  },
  {
   "day": 111,
@@ -2426,20 +2426,20 @@
   "theme": "Spring cleaning",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 85,
+  "botHeight": 51,
   "objects": [
-   "mug",
-   "soccer",
-   "football",
-   "can",
-   "dumbbell",
-   "dice",
-   "teapot",
-   "book"
+   "skateboard",
+   "candle",
+   "plank",
+   "plank",
+   "crate",
+   "book",
+   "shoebox",
+   "shoebox"
   ],
-  "rerolls": 1
+  "rerolls": 22
  },
  {
   "day": 112,
@@ -2492,20 +2492,20 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": true,
-  "botHeight": 73,
+  "clearRate": 38,
+  "centerOk": false,
+  "botHeight": 157,
   "objects": [
-   "crate",
-   "plank",
-   "book",
-   "brick",
-   "cone",
    "amp",
-   "lantern",
-   "bracket"
+   "amp",
+   "brick",
+   "paintcan",
+   "paintcan",
+   "crate",
+   "toycar",
+   "cone"
   ],
-  "rerolls": 36
+  "rerolls": 30
  },
  {
   "day": 115,
@@ -2513,21 +2513,21 @@
   "weekday": "Thu",
   "theme": "Garage sale",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 120,
+  "measured": "Easy",
+  "clearRate": 88,
+  "centerOk": true,
+  "botHeight": 104,
   "objects": [
+   "plank",
    "crate",
-   "brick",
-   "plank",
-   "tire",
-   "candle",
-   "plank",
-   "brick",
-   "book"
+   "skateboard",
+   "book",
+   "amp",
+   "book",
+   "crate",
+   "plank"
   ],
-  "rerolls": 24
+  "rerolls": 30
  },
  {
   "day": 116,
@@ -2536,42 +2536,42 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 152,
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 71,
   "objects": [
-   "paintcan",
-   "bracket",
+   "skateboard",
+   "crate",
    "paintcan",
    "plank",
-   "plank",
-   "dumbbell",
-   "pillow",
-   "brick"
+   "brick",
+   "paintcan",
+   "amp",
+   "cone"
   ],
-  "rerolls": 8
+  "rerolls": 13
  },
  {
   "day": 117,
   "date": "2027-03-27",
   "weekday": "Sat",
   "theme": "Garage sale",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 75,
+  "botHeight": 190,
   "objects": [
+   "amp",
+   "paintcan",
+   "flipflop",
+   "amp",
    "plank",
-   "cheese",
-   "book",
-   "tire",
    "brick",
-   "tire",
    "paintcan",
    "bracket"
   ],
-  "rerolls": 6
+  "rerolls": 30
  },
  {
   "day": 118,
@@ -2580,20 +2580,20 @@
   "theme": "Garage sale",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 77,
+  "botHeight": 131,
   "objects": [
-   "skateboard",
+   "brick",
+   "paintcan",
+   "shoebox",
    "spike",
    "paintcan",
-   "bracket",
-   "cone",
-   "brick",
    "plank",
-   "cone"
+   "plank",
+   "rollingpin"
   ],
-  "rerolls": 2
+  "rerolls": 21
  },
  {
   "day": 119,
@@ -2646,20 +2646,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 66,
+  "botHeight": 69,
   "objects": [
-   "egg",
-   "toaster",
-   "mug",
+   "can",
    "rollingpin",
-   "plank",
+   "crate",
+   "brick",
    "toaster",
-   "shoebox",
+   "rollingpin",
+   "toaster",
    "book"
   ],
-  "rerolls": 17
+  "rerolls": 21
  },
  {
   "day": 122,
@@ -2668,20 +2668,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 57,
+  "botHeight": 70,
   "objects": [
+   "book",
+   "rollingpin",
    "can",
-   "plank",
-   "crate",
    "toaster",
+   "shoebox",
    "can",
-   "crate",
-   "toaster",
-   "teapot"
+   "brick",
+   "toaster"
   ],
-  "rerolls": 40
+  "rerolls": 13
  },
  {
   "day": 123,
@@ -2690,42 +2690,42 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 61,
+  "botHeight": 57,
   "objects": [
-   "rollingpin",
-   "rollingpin",
+   "book",
+   "mug",
+   "book",
    "brick",
-   "can",
+   "rollingpin",
    "toaster",
-   "crate",
-   "watermelon",
-   "cheese"
+   "toaster",
+   "watermelon"
   ],
-  "rerolls": 51
+  "rerolls": 19
  },
  {
   "day": 124,
   "date": "2027-04-03",
   "weekday": "Sat",
   "theme": "Kitchen week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 4,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 55,
+  "botHeight": 53,
   "objects": [
-   "egg",
-   "watermelon",
-   "toaster",
-   "toaster",
-   "can",
+   "mug",
    "book",
-   "egg",
-   "mug"
+   "shoebox",
+   "toaster",
+   "mug",
+   "plank",
+   "toaster",
+   "shoebox"
   ],
-  "rerolls": 2
+  "rerolls": 3
  },
  {
   "day": 125,
@@ -2734,20 +2734,20 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 93,
+  "botHeight": 57,
   "objects": [
-   "watermelon",
+   "crate",
+   "can",
+   "rollingpin",
+   "toaster",
    "plank",
-   "toaster",
-   "toaster",
-   "cheese",
-   "egg",
-   "watermelon",
-   "rollingpin"
+   "crate",
+   "plank",
+   "toaster"
   ],
-  "rerolls": 2
+  "rerolls": 10
  },
  {
   "day": 126,
@@ -2800,20 +2800,20 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 133,
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 115,
   "objects": [
-   "brick",
-   "lunchbox",
-   "lamp",
-   "tissue",
+   "book",
    "mug",
-   "plank",
+   "mug",
+   "tissue",
+   "book",
+   "lunchbox",
    "laptop",
-   "lamp"
+   "laptop"
   ],
-  "rerolls": 2
+  "rerolls": 4
  },
  {
   "day": 129,
@@ -2822,20 +2822,20 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 66,
+  "botHeight": 100,
   "objects": [
-   "tissue",
-   "mug",
+   "brick",
    "book",
    "mug",
    "paper",
-   "crate",
-   "bracket",
-   "paper"
+   "mug",
+   "tissue",
+   "plank",
+   "book"
   ],
-  "rerolls": 3
+  "rerolls": 4
  },
  {
   "day": 130,
@@ -2844,42 +2844,42 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
+  "clearRate": 33,
   "centerOk": false,
-  "botHeight": 55,
+  "botHeight": 93,
   "objects": [
-   "mug",
-   "laptop",
-   "mug",
+   "crate",
+   "book",
    "lunchbox",
    "bracket",
-   "book",
-   "plank",
-   "laptop"
+   "mug",
+   "brick",
+   "mug",
+   "paper"
   ],
-  "rerolls": 3
+  "rerolls": 7
  },
  {
   "day": 131,
   "date": "2027-04-10",
   "weekday": "Sat",
   "theme": "Back to the office",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 175,
+  "botHeight": 56,
   "objects": [
-   "plank",
-   "lunchbox",
-   "shoebox",
-   "bracket",
-   "tissue",
    "mug",
-   "bracket",
-   "lamp"
+   "paper",
+   "laptop",
+   "lunchbox",
+   "mug",
+   "lamp",
+   "laptop",
+   "shoebox"
   ],
-  "rerolls": 5
+  "rerolls": 1
  },
  {
   "day": 132,
@@ -2888,20 +2888,20 @@
   "theme": "Back to the office",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 4,
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 63,
+  "botHeight": 75,
   "objects": [
-   "plank",
-   "tissue",
-   "lamp",
+   "mug",
+   "mug",
+   "lunchbox",
    "paper",
-   "mug",
-   "tissue",
-   "mug",
-   "bracket"
+   "crate",
+   "brick",
+   "lunchbox",
+   "tissue"
   ],
-  "rerolls": 6
+  "rerolls": 5
  },
  {
   "day": 133,
@@ -2997,43 +2997,43 @@
   "weekday": "Fri",
   "theme": "Training week",
   "target": "Medium",
-  "measured": "Medium",
+  "measured": "Hard",
   "clearRate": 17,
   "centerOk": true,
-  "botHeight": 57,
+  "botHeight": 75,
   "objects": [
-   "spike",
    "shoebox",
    "skateboard",
-   "football",
-   "football",
-   "book",
    "skateboard",
-   "shoebox"
+   "shoebox",
+   "brick",
+   "crate",
+   "dumbbell",
+   "crate"
   ],
-  "rerolls": 12
+  "rerolls": 30
  },
  {
   "day": 138,
   "date": "2027-04-17",
   "weekday": "Sat",
   "theme": "Training week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 46,
   "centerOk": false,
-  "botHeight": 62,
+  "botHeight": 51,
   "objects": [
-   "soccer",
-   "football",
+   "skateboard",
+   "brick",
    "crate",
    "shoebox",
-   "dumbbell",
-   "spike",
    "shoebox",
-   "football"
+   "football",
+   "skateboard",
+   "brick"
   ],
-  "rerolls": 5
+  "rerolls": 30
  },
  {
   "day": 139,
@@ -3042,20 +3042,20 @@
   "theme": "Training week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 83,
+  "botHeight": 102,
   "objects": [
+   "crate",
    "dumbbell",
-   "tire",
-   "tire",
-   "shoebox",
-   "dumbbell",
-   "shoebox",
    "spike",
-   "skateboard"
+   "shoebox",
+   "shoebox",
+   "book",
+   "football",
+   "dumbbell"
   ],
-  "rerolls": 12
+  "rerolls": 30
  },
  {
   "day": 140,
@@ -3108,20 +3108,20 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 42,
   "centerOk": false,
-  "botHeight": 34,
+  "botHeight": 72,
   "objects": [
-   "skateboard",
-   "teddy",
-   "dice",
+   "crate",
    "pillow",
-   "book",
    "dice",
+   "crate",
+   "pillow",
    "skateboard",
+   "book",
    "lunchbox"
   ],
-  "rerolls": 49
+  "rerolls": 4
  },
  {
   "day": 143,
@@ -3172,22 +3172,22 @@
   "date": "2027-04-24",
   "weekday": "Sat",
   "theme": "Kids' room",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 96,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
+  "centerOk": true,
+  "botHeight": 132,
   "objects": [
-   "duck",
-   "teddy",
-   "duck",
-   "shoebox",
+   "dice",
+   "dice",
    "amp",
    "amp",
-   "toycar",
+   "lunchbox",
+   "pillow",
+   "skateboard",
    "skateboard"
   ],
-  "rerolls": 3
+  "rerolls": 15
  },
  {
   "day": 146,
@@ -3196,20 +3196,20 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 55,
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 54,
   "objects": [
-   "plank",
-   "teddy",
-   "lunchbox",
-   "brick",
    "skateboard",
-   "duck",
+   "lunchbox",
+   "dice",
    "toycar",
+   "amp",
+   "toycar",
+   "lunchbox",
    "duck"
   ],
-  "rerolls": 1
+  "rerolls": 30
  },
  {
   "day": 147,
@@ -3262,20 +3262,20 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 149,
+  "clearRate": 29,
+  "centerOk": true,
+  "botHeight": 71,
   "objects": [
-   "amp",
-   "mug",
+   "surfboard",
+   "paintcan",
+   "plank",
+   "book",
+   "paintcan",
    "crate",
    "amp",
-   "plank",
-   "cone",
-   "brick",
-   "cone"
+   "amp"
   ],
-  "rerolls": 8
+  "rerolls": 7
  },
  {
   "day": 150,
@@ -3284,20 +3284,20 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 147,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 105,
   "objects": [
-   "lantern",
-   "amp",
-   "crate",
-   "crate",
    "plank",
+   "surfboard",
+   "paintcan",
+   "cone",
+   "crate",
    "amp",
-   "plank",
-   "bracket"
+   "brick",
+   "crate"
   ],
-  "rerolls": 8
+  "rerolls": 30
  },
  {
   "day": 151,
@@ -3305,43 +3305,43 @@
   "weekday": "Fri",
   "theme": "Garage sale",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": true,
-  "botHeight": 77,
+  "measured": "Easy",
+  "clearRate": 92,
+  "centerOk": false,
+  "botHeight": 100,
   "objects": [
-   "candle",
-   "log",
-   "cone",
-   "amp",
+   "crate",
+   "paintcan",
+   "crate",
+   "paintcan",
+   "skateboard",
    "brick",
    "plank",
-   "plank",
-   "brick"
+   "plank"
   ],
-  "rerolls": 3
+  "rerolls": 30
  },
  {
   "day": 152,
   "date": "2027-05-01",
   "weekday": "Sat",
   "theme": "Garage sale",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 4,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 74,
+  "botHeight": 126,
   "objects": [
-   "bracket",
-   "surfboard",
-   "shoebox",
-   "plank",
+   "brick",
+   "crate",
+   "mug",
+   "amp",
    "paintcan",
-   "tire",
-   "tire",
-   "paintcan"
+   "plank",
+   "plank",
+   "crate"
   ],
-  "rerolls": 17
+  "rerolls": 5
  },
  {
   "day": 153,
@@ -3350,20 +3350,20 @@
   "theme": "Garage sale",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 62,
+  "botHeight": 78,
   "objects": [
+   "crate",
    "plank",
-   "tire",
    "amp",
-   "toycar",
-   "rollingpin",
-   "amp",
-   "tire",
-   "cone"
+   "paintcan",
+   "brick",
+   "plank",
+   "spike",
+   "lantern"
   ],
-  "rerolls": 4
+  "rerolls": 25
  },
  {
   "day": 154,
@@ -3396,14 +3396,14 @@
   "measured": "Easy",
   "clearRate": 100,
   "centerOk": true,
-  "botHeight": 224,
+  "botHeight": 186,
   "objects": [
    "cooler",
    "brick",
    "cooler",
    "brick",
    "book",
-   "plank",
+   "bucket",
    "flipflop",
    "bucket"
   ],
@@ -3437,21 +3437,21 @@
   "weekday": "Thu",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": true,
-  "botHeight": 117,
+  "measured": "Hard",
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 143,
   "objects": [
+   "crate",
+   "crate",
+   "lantern",
    "cooler",
-   "shoebox",
-   "bucket",
-   "book",
    "surfboard",
-   "log",
-   "log",
-   "cooler"
+   "plank",
+   "brick",
+   "shoebox"
   ],
-  "rerolls": 27
+  "rerolls": 30
  },
  {
   "day": 158,
@@ -3460,14 +3460,14 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 86,
+  "botHeight": 110,
   "objects": [
    "candle",
    "crate",
    "cooler",
-   "plank",
+   "bucket",
    "flipflop",
    "cooler",
    "bucket",
@@ -3480,22 +3480,22 @@
   "date": "2027-05-08",
   "weekday": "Sat",
   "theme": "Summer dreaming",
-  "target": "Hard",
+  "target": "Medium",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 72,
+  "botHeight": 59,
   "objects": [
-   "book",
-   "duck",
-   "pan",
-   "cooler",
-   "beachball",
+   "crate",
    "candle",
+   "book",
+   "crate",
+   "log",
+   "flipflop",
    "cooler",
-   "log"
+   "cooler"
   ],
-  "rerolls": 5
+  "rerolls": 30
  },
  {
   "day": 160,
@@ -3504,20 +3504,20 @@
   "theme": "Summer dreaming",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 66,
+  "clearRate": 21,
+  "centerOk": true,
+  "botHeight": 68,
   "objects": [
-   "brick",
-   "flipflop",
-   "pinecone",
    "candle",
-   "book",
-   "log",
-   "log",
-   "pan"
+   "surfboard",
+   "shoebox",
+   "shoebox",
+   "flipflop",
+   "cooler",
+   "cooler",
+   "beachball"
   ],
-  "rerolls": 4
+  "rerolls": 23
  },
  {
   "day": 161,
@@ -3570,20 +3570,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": true,
-  "botHeight": 104,
+  "clearRate": 33,
+  "centerOk": false,
+  "botHeight": 147,
   "objects": [
-   "brick",
-   "crate",
+   "book",
+   "toaster",
    "plank",
-   "can",
-   "can",
    "toaster",
-   "toaster",
-   "pan"
+   "can",
+   "brick",
+   "can",
+   "brick"
   ],
-  "rerolls": 15
+  "rerolls": 2
  },
  {
   "day": 164,
@@ -3592,20 +3592,20 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 84,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 131,
   "objects": [
-   "crate",
-   "toaster",
-   "plank",
-   "egg",
-   "toaster",
-   "book",
    "rollingpin",
-   "cheese"
+   "brick",
+   "plank",
+   "toaster",
+   "toaster",
+   "crate",
+   "can",
+   "brick"
   ],
-  "rerolls": 12
+  "rerolls": 1
  },
  {
   "day": 165,
@@ -3634,22 +3634,22 @@
   "date": "2027-05-15",
   "weekday": "Sat",
   "theme": "Kitchen week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 81,
+  "botHeight": 68,
   "objects": [
+   "rollingpin",
+   "can",
+   "toaster",
    "mug",
-   "cheese",
-   "teapot",
+   "shoebox",
    "book",
-   "watermelon",
-   "mug",
-   "book",
-   "toaster"
+   "toaster",
+   "book"
   ],
-  "rerolls": 1
+  "rerolls": 23
  },
  {
   "day": 167,
@@ -3658,20 +3658,20 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 68,
+  "clearRate": 21,
+  "centerOk": true,
+  "botHeight": 71,
   "objects": [
-   "cheese",
-   "toaster",
    "can",
-   "cheese",
-   "teapot",
    "toaster",
-   "pan",
-   "can"
+   "rollingpin",
+   "toaster",
+   "mug",
+   "rollingpin",
+   "crate",
+   "book"
   ],
-  "rerolls": 2
+  "rerolls": 8
  },
  {
   "day": 168,
@@ -3746,20 +3746,20 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 17,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 63,
+  "botHeight": 94,
   "objects": [
-   "shoebox",
-   "skateboard",
-   "shoebox",
    "football",
-   "book",
-   "plank",
+   "spike",
+   "shoebox",
    "brick",
-   "skateboard"
+   "book",
+   "shoebox",
+   "spike",
+   "book"
   ],
-  "rerolls": 24
+  "rerolls": 8
  },
  {
   "day": 172,
@@ -3788,20 +3788,20 @@
   "date": "2027-05-22",
   "weekday": "Sat",
   "theme": "Training week",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 77,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 120,
   "objects": [
-   "skateboard",
-   "book",
-   "basketball",
-   "basketball",
-   "spike",
-   "football",
+   "dumbbell",
+   "brick",
+   "crate",
    "shoebox",
-   "shoebox"
+   "plank",
+   "dumbbell",
+   "shoebox",
+   "crate"
   ],
   "rerolls": 2
  },
@@ -3812,20 +3812,20 @@
   "theme": "Training week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 68,
+  "botHeight": 98,
   "objects": [
+   "spike",
+   "brick",
+   "shoebox",
    "dumbbell",
    "shoebox",
    "skateboard",
-   "shoebox",
-   "football",
-   "spike",
-   "basketball",
-   "spike"
+   "dumbbell",
+   "book"
   ],
-  "rerolls": 16
+  "rerolls": 21
  },
  {
   "day": 175,
@@ -3921,43 +3921,43 @@
   "weekday": "Fri",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 21,
-  "centerOk": true,
-  "botHeight": 195,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": false,
+  "botHeight": 92,
   "objects": [
-   "cooler",
-   "candle",
-   "brick",
-   "bucket",
-   "flipflop",
-   "shoebox",
+   "surfboard",
    "plank",
-   "bucket"
+   "flipflop",
+   "cooler",
+   "shoebox",
+   "cooler",
+   "crate",
+   "shoebox"
   ],
-  "rerolls": 19
+  "rerolls": 30
  },
  {
   "day": 180,
   "date": "2027-05-29",
   "weekday": "Sat",
   "theme": "Summer dreaming",
-  "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 0,
+  "target": "Medium",
+  "measured": "Medium",
+  "clearRate": 38,
   "centerOk": false,
-  "botHeight": 103,
+  "botHeight": 102,
   "objects": [
-   "cooler",
-   "beachball",
-   "lantern",
-   "surfboard",
-   "watermelon",
-   "cooler",
+   "flipflop",
    "shoebox",
-   "bucket"
+   "crate",
+   "cooler",
+   "cooler",
+   "flipflop",
+   "bucket",
+   "book"
   ],
-  "rerolls": 3
+  "rerolls": 25
  },
  {
   "day": 181,
@@ -3966,19 +3966,19 @@
   "theme": "Summer dreaming",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 0,
-  "centerOk": false,
-  "botHeight": 45,
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 179,
   "objects": [
-   "watermelon",
-   "flipflop",
-   "flipflop",
+   "book",
    "cooler",
-   "watermelon",
-   "cooler",
+   "candle",
    "bucket",
-   "candle"
+   "cooler",
+   "log",
+   "shoebox",
+   "lantern"
   ],
-  "rerolls": 1
+  "rerolls": 9
  }
 ]
