@@ -19,7 +19,8 @@
    "shoebox",
    "bracket"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 202
  },
  {
   "day": 2,
@@ -41,7 +42,8 @@
    "amp",
    "pillow"
   ],
-  "rerolls": 22
+  "rerolls": 22,
+  "best": 112
  },
  {
   "day": 3,
@@ -63,7 +65,8 @@
    "mug",
    "bracket"
   ],
-  "rerolls": 17
+  "rerolls": 17,
+  "best": 184
  },
  {
   "day": 4,
@@ -85,7 +88,8 @@
    "spike",
    "plank"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 114
  },
  {
   "day": 5,
@@ -107,7 +111,8 @@
    "shoebox",
    "crate"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 127
  },
  {
   "day": 6,
@@ -129,7 +134,8 @@
    "book",
    "plank"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 128
  },
  {
   "day": 7,
@@ -151,7 +157,8 @@
    "book",
    "cheese"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 199
  },
  {
   "day": 8,
@@ -173,7 +180,8 @@
    "shoebox",
    "crate"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 105
  },
  {
   "day": 9,
@@ -195,7 +203,8 @@
    "toaster",
    "egg"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 93
  },
  {
   "day": 10,
@@ -217,7 +226,8 @@
    "toaster",
    "egg"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 106
  },
  {
   "day": 11,
@@ -239,7 +249,8 @@
    "plank",
    "pan"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 149
  },
  {
   "day": 12,
@@ -261,7 +272,8 @@
    "book",
    "cheese"
   ],
-  "rerolls": 12
+  "rerolls": 12,
+  "best": 128
  },
  {
   "day": 13,
@@ -283,7 +295,8 @@
    "rollingpin",
    "toaster"
   ],
-  "rerolls": 22
+  "rerolls": 22,
+  "best": 96
  },
  {
   "day": 14,
@@ -305,7 +318,8 @@
    "book",
    "globe"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 111
  },
  {
   "day": 15,
@@ -327,7 +341,8 @@
    "gift",
    "brick"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 124
  },
  {
   "day": 16,
@@ -349,7 +364,8 @@
    "pillow",
    "log"
   ],
-  "rerolls": 17
+  "rerolls": 17,
+  "best": 142
  },
  {
   "day": 17,
@@ -371,7 +387,8 @@
    "candle",
    "pinecone"
   ],
-  "rerolls": 22
+  "rerolls": 22,
+  "best": 153
  },
  {
   "day": 18,
@@ -393,7 +410,8 @@
    "candle",
    "teapot"
   ],
-  "rerolls": 26
+  "rerolls": 26,
+  "best": 168
  },
  {
   "day": 19,
@@ -415,7 +433,8 @@
    "tissue",
    "tissue"
   ],
-  "rerolls": 21
+  "rerolls": 21,
+  "best": 112
  },
  {
   "day": 20,
@@ -437,7 +456,8 @@
    "tissue",
    "tissue"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 113
  },
  {
   "day": 21,
@@ -459,7 +479,8 @@
    "log",
    "gift"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 126
  },
  {
   "day": 22,
@@ -481,7 +502,8 @@
    "pillow",
    "tissue"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 140
  },
  {
   "day": 23,
@@ -503,7 +525,8 @@
    "candle",
    "log"
   ],
-  "rerolls": 17
+  "rerolls": 17,
+  "best": 122
  },
  {
   "day": 24,
@@ -525,7 +548,8 @@
    "lantern",
    "gift"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 142
  },
  {
   "day": 25,
@@ -547,7 +571,8 @@
    "cooler",
    "shoebox"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 109
  },
  {
   "day": 26,
@@ -569,7 +594,8 @@
    "gift",
    "teapot"
   ],
-  "rerolls": 29
+  "rerolls": 29,
+  "best": 203
  },
  {
   "day": 27,
@@ -591,7 +617,8 @@
    "tissue",
    "candle"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 210
  },
  {
   "day": 28,
@@ -613,7 +640,8 @@
    "shoebox",
    "toycar"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 187
  },
  {
   "day": 29,
@@ -635,7 +663,8 @@
    "flipflop",
    "mug"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 151
  },
  {
   "day": 30,
@@ -657,7 +686,8 @@
    "egg",
    "cheese"
   ],
-  "rerolls": 43
+  "rerolls": 43,
+  "best": 101
  },
  {
   "day": 31,
@@ -679,7 +709,8 @@
    "spike",
    "tissue"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 117
  },
  {
   "day": 32,
@@ -701,7 +732,8 @@
    "football",
    "flipflop"
   ],
-  "rerolls": 32
+  "rerolls": 32,
+  "best": 114
  },
  {
   "day": 33,
@@ -723,7 +755,8 @@
    "lantern",
    "dice"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 115
  },
  {
   "day": 34,
@@ -745,7 +778,8 @@
    "book",
    "lunchbox"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 130
  },
  {
   "day": 35,
@@ -767,7 +801,8 @@
    "dumbbell",
    "brick"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 193
  },
  {
   "day": 36,
@@ -789,7 +824,8 @@
    "shoebox",
    "book"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 100
  },
  {
   "day": 37,
@@ -811,7 +847,8 @@
    "shoebox",
    "book"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 124
  },
  {
   "day": 38,
@@ -833,7 +870,8 @@
    "skateboard",
    "crate"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 135
  },
  {
   "day": 39,
@@ -855,7 +893,8 @@
    "shoebox",
    "shoebox"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 139
  },
  {
   "day": 40,
@@ -877,7 +916,8 @@
    "dumbbell",
    "brick"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 169
  },
  {
   "day": 41,
@@ -899,7 +939,8 @@
    "spike",
    "skateboard"
   ],
-  "rerolls": 10
+  "rerolls": 10,
+  "best": 92
  },
  {
   "day": 42,
@@ -921,7 +962,8 @@
    "mug",
    "mug"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 82
  },
  {
   "day": 43,
@@ -943,7 +985,8 @@
    "lunchbox",
    "mug"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 164
  },
  {
   "day": 44,
@@ -965,7 +1008,8 @@
    "mug",
    "paper"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 90
  },
  {
   "day": 45,
@@ -987,7 +1031,8 @@
    "bracket",
    "book"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 108
  },
  {
   "day": 46,
@@ -1009,7 +1054,8 @@
    "book",
    "paper"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 153
  },
  {
   "day": 47,
@@ -1031,7 +1077,8 @@
    "mug",
    "lamp"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 176
  },
  {
   "day": 48,
@@ -1053,7 +1100,8 @@
    "laptop",
    "pillow"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 98
  },
  {
   "day": 49,
@@ -1075,7 +1123,8 @@
    "book",
    "brick"
   ],
-  "rerolls": 26
+  "rerolls": 26,
+  "best": 177
  },
  {
   "day": 50,
@@ -1097,7 +1146,8 @@
    "pillow",
    "lunchbox"
   ],
-  "rerolls": 43
+  "rerolls": 43,
+  "best": 103
  },
  {
   "day": 51,
@@ -1119,7 +1169,8 @@
    "crate",
    "lunchbox"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 117
  },
  {
   "day": 52,
@@ -1141,7 +1192,8 @@
    "lunchbox",
    "toycar"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 100
  },
  {
   "day": 53,
@@ -1163,7 +1215,8 @@
    "lunchbox",
    "lunchbox"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 88
  },
  {
   "day": 54,
@@ -1185,7 +1238,8 @@
    "amp",
    "dice"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 97
  },
  {
   "day": 55,
@@ -1207,7 +1261,8 @@
    "book",
    "pillow"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 98
  },
  {
   "day": 56,
@@ -1229,7 +1284,8 @@
    "shoebox",
    "bucket"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 184
  },
  {
   "day": 57,
@@ -1251,7 +1307,8 @@
    "cooler",
    "brick"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 91
  },
  {
   "day": 58,
@@ -1273,7 +1330,8 @@
    "cooler",
    "brick"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 159
  },
  {
   "day": 59,
@@ -1295,7 +1353,8 @@
    "crate",
    "surfboard"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 105
  },
  {
   "day": 60,
@@ -1317,7 +1376,8 @@
    "surfboard",
    "log"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 97
  },
  {
   "day": 61,
@@ -1339,7 +1399,8 @@
    "log",
    "cooler"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 174
  },
  {
   "day": 62,
@@ -1361,7 +1422,8 @@
    "log",
    "plank"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 112
  },
  {
   "day": 63,
@@ -1383,7 +1445,8 @@
    "pillow",
    "globe"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 114
  },
  {
   "day": 64,
@@ -1405,7 +1468,8 @@
    "log",
    "globe"
   ],
-  "rerolls": 12
+  "rerolls": 12,
+  "best": 145
  },
  {
   "day": 65,
@@ -1427,7 +1491,8 @@
    "log",
    "gift"
   ],
-  "rerolls": 21
+  "rerolls": 21,
+  "best": 112
  },
  {
   "day": 66,
@@ -1449,7 +1514,8 @@
    "tissue",
    "pillow"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 180
  },
  {
   "day": 67,
@@ -1471,7 +1537,8 @@
    "gift",
    "teapot"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 108
  },
  {
   "day": 68,
@@ -1493,7 +1560,8 @@
    "tissue",
    "candle"
   ],
-  "rerolls": 25
+  "rerolls": 25,
+  "best": 115
  },
  {
   "day": 69,
@@ -1515,7 +1583,8 @@
    "tissue",
    "pillow"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 114
  },
  {
   "day": 70,
@@ -1537,7 +1606,8 @@
    "shoebox",
    "rollingpin"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 159
  },
  {
   "day": 71,
@@ -1559,7 +1629,8 @@
    "cheese",
    "cheese"
   ],
-  "rerolls": 22
+  "rerolls": 22,
+  "best": 187
  },
  {
   "day": 72,
@@ -1581,7 +1652,8 @@
    "mug",
    "toaster"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 91
  },
  {
   "day": 73,
@@ -1603,7 +1675,8 @@
    "book",
    "book"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 122
  },
  {
   "day": 74,
@@ -1625,7 +1698,8 @@
    "shoebox",
    "rollingpin"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 204
  },
  {
   "day": 75,
@@ -1647,7 +1721,8 @@
    "pan",
    "brick"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 111
  },
  {
   "day": 76,
@@ -1669,7 +1744,8 @@
    "book",
    "cheese"
   ],
-  "rerolls": 21
+  "rerolls": 21,
+  "best": 192
  },
  {
   "day": 77,
@@ -1691,7 +1767,8 @@
    "lantern",
    "book"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 190
  },
  {
   "day": 78,
@@ -1713,7 +1790,8 @@
    "lantern",
    "tissue"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 132
  },
  {
   "day": 79,
@@ -1735,7 +1813,8 @@
    "lantern",
    "tissue"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 132
  },
  {
   "day": 80,
@@ -1757,7 +1836,8 @@
    "tissue",
    "pan"
   ],
-  "rerolls": 25
+  "rerolls": 25,
+  "best": 175
  },
  {
   "day": 81,
@@ -1779,7 +1859,8 @@
    "shoebox",
    "shoebox"
   ],
-  "rerolls": 19
+  "rerolls": 19,
+  "best": 110
  },
  {
   "day": 82,
@@ -1801,7 +1882,8 @@
    "tissue",
    "shoebox"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 109
  },
  {
   "day": 83,
@@ -1823,7 +1905,8 @@
    "pan",
    "brick"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 153
  },
  {
   "day": 84,
@@ -1845,7 +1928,8 @@
    "tissue",
    "mug"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 180
  },
  {
   "day": 85,
@@ -1867,7 +1951,8 @@
    "mug",
    "paper"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 153
  },
  {
   "day": 86,
@@ -1889,7 +1974,8 @@
    "laptop",
    "paper"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 90
  },
  {
   "day": 87,
@@ -1911,7 +1997,8 @@
    "tissue",
    "surfboard"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 206
  },
  {
   "day": 88,
@@ -1933,7 +2020,8 @@
    "laptop",
    "paper"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 130
  },
  {
   "day": 89,
@@ -1955,7 +2043,8 @@
    "mug",
    "book"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 118
  },
  {
   "day": 90,
@@ -1977,7 +2066,8 @@
    "brick",
    "paper"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 101
  },
  {
   "day": 91,
@@ -1999,7 +2089,8 @@
    "skateboard",
    "spike"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 221
  },
  {
   "day": 92,
@@ -2021,7 +2112,8 @@
    "football",
    "dumbbell"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 108
  },
  {
   "day": 93,
@@ -2043,7 +2135,8 @@
    "shoebox",
    "brick"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 148
  },
  {
   "day": 94,
@@ -2065,7 +2158,8 @@
    "crate",
    "brick"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 101
  },
  {
   "day": 95,
@@ -2087,7 +2181,8 @@
    "skateboard",
    "book"
   ],
-  "rerolls": 18
+  "rerolls": 18,
+  "best": 154
  },
  {
   "day": 96,
@@ -2109,7 +2204,8 @@
    "crate",
    "spike"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 103
  },
  {
   "day": 97,
@@ -2131,7 +2227,8 @@
    "shoebox",
    "shoebox"
   ],
-  "rerolls": 19
+  "rerolls": 19,
+  "best": 147
  },
  {
   "day": 98,
@@ -2153,7 +2250,8 @@
    "book",
    "dice"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 114
  },
  {
   "day": 99,
@@ -2175,7 +2273,8 @@
    "skateboard",
    "skateboard"
   ],
-  "rerolls": 24
+  "rerolls": 24,
+  "best": 185
  },
  {
   "day": 100,
@@ -2197,7 +2296,8 @@
    "dice",
    "duck"
   ],
-  "rerolls": 15
+  "rerolls": 15,
+  "best": 93
  },
  {
   "day": 101,
@@ -2219,7 +2319,8 @@
    "toycar",
    "skateboard"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 165
  },
  {
   "day": 102,
@@ -2241,7 +2342,8 @@
    "pillow",
    "pillow"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 101
  },
  {
   "day": 103,
@@ -2263,7 +2365,8 @@
    "skateboard",
    "toycar"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 117
  },
  {
   "day": 104,
@@ -2285,7 +2388,8 @@
    "amp",
    "dice"
   ],
-  "rerolls": 19
+  "rerolls": 19,
+  "best": 90
  },
  {
   "day": 105,
@@ -2307,7 +2411,8 @@
    "amp",
    "beachball"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 109
  },
  {
   "day": 106,
@@ -2329,7 +2434,8 @@
    "paper",
    "spike"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 115
  },
  {
   "day": 107,
@@ -2351,7 +2457,8 @@
    "laptop",
    "log"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 177
  },
  {
   "day": 108,
@@ -2373,7 +2480,8 @@
    "candle",
    "flipflop"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 145
  },
  {
   "day": 109,
@@ -2395,7 +2503,8 @@
    "bracket",
    "cheese"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 96
  },
  {
   "day": 110,
@@ -2417,7 +2526,8 @@
    "pillow",
    "dumbbell"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 169
  },
  {
   "day": 111,
@@ -2439,7 +2549,8 @@
    "shoebox",
    "shoebox"
   ],
-  "rerolls": 22
+  "rerolls": 22,
+  "best": 140
  },
  {
   "day": 112,
@@ -2461,7 +2572,8 @@
    "crate",
    "crate"
   ],
-  "rerolls": 18
+  "rerolls": 18,
+  "best": 196
  },
  {
   "day": 113,
@@ -2483,7 +2595,8 @@
    "amp",
    "can"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 182
  },
  {
   "day": 114,
@@ -2505,7 +2618,8 @@
    "toycar",
    "cone"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 142
  },
  {
   "day": 115,
@@ -2527,7 +2641,8 @@
    "brick",
    "toycar"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 204
  },
  {
   "day": 116,
@@ -2549,7 +2664,8 @@
    "amp",
    "cone"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 165
  },
  {
   "day": 117,
@@ -2571,7 +2687,8 @@
    "paintcan",
    "bracket"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 170
  },
  {
   "day": 118,
@@ -2593,7 +2710,8 @@
    "mug",
    "plank"
   ],
-  "rerolls": 40
+  "rerolls": 40,
+  "best": 184
  },
  {
   "day": 119,
@@ -2615,7 +2733,8 @@
    "toaster",
    "can"
   ],
-  "rerolls": 12
+  "rerolls": 12,
+  "best": 95
  },
  {
   "day": 120,
@@ -2637,7 +2756,8 @@
    "toaster",
    "egg"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 105
  },
  {
   "day": 121,
@@ -2659,7 +2779,8 @@
    "toaster",
    "book"
   ],
-  "rerolls": 21
+  "rerolls": 21,
+  "best": 108
  },
  {
   "day": 122,
@@ -2681,7 +2802,8 @@
    "brick",
    "toaster"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 134
  },
  {
   "day": 123,
@@ -2703,7 +2825,8 @@
    "toaster",
    "watermelon"
   ],
-  "rerolls": 19
+  "rerolls": 19,
+  "best": 150
  },
  {
   "day": 124,
@@ -2725,7 +2848,8 @@
    "crate",
    "mug"
   ],
-  "rerolls": 3
+  "rerolls": 3,
+  "best": 85
  },
  {
   "day": 125,
@@ -2747,7 +2871,8 @@
    "can",
    "cheese"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 179
  },
  {
   "day": 126,
@@ -2769,7 +2894,8 @@
    "book",
    "brick"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 93
  },
  {
   "day": 127,
@@ -2791,7 +2917,8 @@
    "laptop",
    "book"
   ],
-  "rerolls": 18
+  "rerolls": 18,
+  "best": 125
  },
  {
   "day": 128,
@@ -2813,7 +2940,8 @@
    "laptop",
    "laptop"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 215
  },
  {
   "day": 129,
@@ -2835,7 +2963,8 @@
    "laptop",
    "book"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 170
  },
  {
   "day": 130,
@@ -2857,7 +2986,8 @@
    "mug",
    "paper"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 102
  },
  {
   "day": 131,
@@ -2879,7 +3009,8 @@
    "laptop",
    "shoebox"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 118
  },
  {
   "day": 132,
@@ -2901,7 +3032,8 @@
    "lunchbox",
    "tissue"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 109
  },
  {
   "day": 133,
@@ -2923,7 +3055,8 @@
    "crate",
    "skateboard"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 97
  },
  {
   "day": 134,
@@ -2945,7 +3078,8 @@
    "brick",
    "brick"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 91
  },
  {
   "day": 135,
@@ -2967,7 +3101,8 @@
    "dumbbell",
    "spike"
   ],
-  "rerolls": 20
+  "rerolls": 20,
+  "best": 124
  },
  {
   "day": 136,
@@ -2989,7 +3124,8 @@
    "football",
    "brick"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 87
  },
  {
   "day": 137,
@@ -3011,7 +3147,8 @@
    "spike",
    "crate"
   ],
-  "rerolls": 1
+  "rerolls": 1,
+  "best": 172
  },
  {
   "day": 138,
@@ -3033,7 +3170,8 @@
    "skateboard",
    "brick"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 94
  },
  {
   "day": 139,
@@ -3055,7 +3193,8 @@
    "football",
    "dumbbell"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 104
  },
  {
   "day": 140,
@@ -3077,7 +3216,8 @@
    "lunchbox",
    "duck"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 119
  },
  {
   "day": 141,
@@ -3099,7 +3239,8 @@
    "dice",
    "skateboard"
   ],
-  "rerolls": 15
+  "rerolls": 15,
+  "best": 113
  },
  {
   "day": 142,
@@ -3121,7 +3262,8 @@
    "book",
    "lunchbox"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 104
  },
  {
   "day": 143,
@@ -3143,7 +3285,8 @@
    "plank",
    "teddy"
   ],
-  "rerolls": 44
+  "rerolls": 44,
+  "best": 96
  },
  {
   "day": 144,
@@ -3165,7 +3308,8 @@
    "toycar",
    "dice"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 80
  },
  {
   "day": 145,
@@ -3187,7 +3331,8 @@
    "skateboard",
    "skateboard"
   ],
-  "rerolls": 15
+  "rerolls": 15,
+  "best": 102
  },
  {
   "day": 146,
@@ -3209,7 +3354,8 @@
    "lunchbox",
    "duck"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 66
  },
  {
   "day": 147,
@@ -3231,7 +3377,8 @@
    "brick",
    "shoebox"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 82
  },
  {
   "day": 148,
@@ -3253,7 +3400,8 @@
    "plank",
    "brick"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 110
  },
  {
   "day": 149,
@@ -3275,7 +3423,8 @@
    "amp",
    "amp"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 117
  },
  {
   "day": 150,
@@ -3297,7 +3446,8 @@
    "brick",
    "crate"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 123
  },
  {
   "day": 151,
@@ -3319,7 +3469,8 @@
    "amp",
    "brick"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 126
  },
  {
   "day": 152,
@@ -3341,7 +3492,8 @@
    "lantern",
    "brick"
   ],
-  "rerolls": 4
+  "rerolls": 4,
+  "best": 119
  },
  {
   "day": 153,
@@ -3363,7 +3515,8 @@
    "plank",
    "flipflop"
   ],
-  "rerolls": 23
+  "rerolls": 23,
+  "best": 111
  },
  {
   "day": 154,
@@ -3385,7 +3538,8 @@
    "brick",
    "shoebox"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 117
  },
  {
   "day": 155,
@@ -3407,7 +3561,8 @@
    "flipflop",
    "bucket"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 185
  },
  {
   "day": 156,
@@ -3429,7 +3584,8 @@
    "flipflop",
    "pan"
   ],
-  "rerolls": 11
+  "rerolls": 11,
+  "best": 120
  },
  {
   "day": 157,
@@ -3451,7 +3607,8 @@
    "cooler",
    "brick"
   ],
-  "rerolls": 20
+  "rerolls": 20,
+  "best": 126
  },
  {
   "day": 158,
@@ -3473,7 +3630,8 @@
    "bucket",
    "pan"
   ],
-  "rerolls": 34
+  "rerolls": 34,
+  "best": 146
  },
  {
   "day": 159,
@@ -3495,7 +3653,8 @@
    "candle",
    "candle"
   ],
-  "rerolls": 30
+  "rerolls": 30,
+  "best": 171
  },
  {
   "day": 160,
@@ -3517,7 +3676,8 @@
    "cooler",
    "beachball"
   ],
-  "rerolls": 23
+  "rerolls": 23,
+  "best": 106
  },
  {
   "day": 161,
@@ -3539,7 +3699,8 @@
    "toaster",
    "mug"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 192
  },
  {
   "day": 162,
@@ -3561,7 +3722,8 @@
    "rollingpin",
    "brick"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 102
  },
  {
   "day": 163,
@@ -3583,7 +3745,8 @@
    "can",
    "brick"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 170
  },
  {
   "day": 164,
@@ -3605,7 +3768,8 @@
    "mug",
    "cheese"
   ],
-  "rerolls": 14
+  "rerolls": 14,
+  "best": 186
  },
  {
   "day": 165,
@@ -3627,7 +3791,8 @@
    "brick",
    "toaster"
   ],
-  "rerolls": 14
+  "rerolls": 14,
+  "best": 97
  },
  {
   "day": 166,
@@ -3649,7 +3814,8 @@
    "toaster",
    "book"
   ],
-  "rerolls": 23
+  "rerolls": 23,
+  "best": 152
  },
  {
   "day": 167,
@@ -3671,7 +3837,8 @@
    "crate",
    "book"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 111
  },
  {
   "day": 168,
@@ -3693,7 +3860,8 @@
    "shoebox",
    "spike"
   ],
-  "rerolls": 6
+  "rerolls": 6,
+  "best": 99
  },
  {
   "day": 169,
@@ -3715,7 +3883,8 @@
    "shoebox",
    "book"
   ],
-  "rerolls": 7
+  "rerolls": 7,
+  "best": 80
  },
  {
   "day": 170,
@@ -3737,7 +3906,8 @@
    "book",
    "brick"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 134
  },
  {
   "day": 171,
@@ -3759,7 +3929,8 @@
    "spike",
    "book"
   ],
-  "rerolls": 8
+  "rerolls": 8,
+  "best": 81
  },
  {
   "day": 172,
@@ -3781,7 +3952,8 @@
    "basketball",
    "spike"
   ],
-  "rerolls": 13
+  "rerolls": 13,
+  "best": 105
  },
  {
   "day": 173,
@@ -3803,7 +3975,8 @@
    "shoebox",
    "crate"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 107
  },
  {
   "day": 174,
@@ -3825,7 +3998,8 @@
    "dumbbell",
    "book"
   ],
-  "rerolls": 21
+  "rerolls": 21,
+  "best": 153
  },
  {
   "day": 175,
@@ -3847,7 +4021,8 @@
    "flipflop",
    "cooler"
   ],
-  "rerolls": 5
+  "rerolls": 5,
+  "best": 103
  },
  {
   "day": 176,
@@ -3869,7 +4044,8 @@
    "flipflop",
    "candle"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 202
  },
  {
   "day": 177,
@@ -3891,7 +4067,8 @@
    "flipflop",
    "crate"
   ],
-  "rerolls": 16
+  "rerolls": 16,
+  "best": 144
  },
  {
   "day": 178,
@@ -3913,7 +4090,8 @@
    "crate",
    "beachball"
   ],
-  "rerolls": 39
+  "rerolls": 39,
+  "best": 149
  },
  {
   "day": 179,
@@ -3935,7 +4113,8 @@
    "flipflop",
    "shoebox"
   ],
-  "rerolls": 2
+  "rerolls": 2,
+  "best": 179
  },
  {
   "day": 180,
@@ -3957,7 +4136,8 @@
    "bucket",
    "book"
   ],
-  "rerolls": 25
+  "rerolls": 25,
+  "best": 155
  },
  {
   "day": 181,
@@ -3979,6 +4159,7 @@
    "shoebox",
    "lantern"
   ],
-  "rerolls": 9
+  "rerolls": 9,
+  "best": 177
  }
 ]
