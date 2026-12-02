@@ -29,21 +29,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 75,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 178,
   "objects": [
-   "amp",
-   "plank",
-   "crate",
-   "book",
-   "shoebox",
+   "battery",
+   "paintcan",
+   "toolbox",
+   "cinder",
    "toycar",
-   "amp",
-   "pillow"
+   "thermos",
+   "plank",
+   "records"
   ],
-  "rerolls": 22,
-  "best": 112
+  "rerolls": 6,
+  "best": 147
  },
  {
   "day": 3,
@@ -52,21 +52,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 97,
+  "botHeight": 61,
   "objects": [
-   "brick",
-   "crate",
+   "candle",
+   "castle",
    "amp",
-   "cone",
-   "brick",
-   "paintcan",
+   "blanket",
+   "stove",
+   "shoebox",
    "mug",
-   "bracket"
+   "book"
   ],
-  "rerolls": 17,
-  "best": 184
+  "rerolls": 16,
+  "best": 125
  },
  {
   "day": 4,
@@ -75,21 +75,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": true,
-  "botHeight": 111,
+  "clearRate": 29,
+  "centerOk": false,
+  "botHeight": 53,
   "objects": [
-   "brick",
-   "crate",
-   "toycar",
-   "brick",
-   "crate",
-   "amp",
-   "spike",
-   "plank"
+   "records",
+   "flipflop",
+   "surfboard",
+   "cinder",
+   "toolbox",
+   "paintcan",
+   "plank",
+   "battery"
   ],
-  "rerolls": 7,
-  "best": 114
+  "rerolls": 22,
+  "best": 111
  },
  {
   "day": 5,
@@ -97,22 +97,22 @@
   "weekday": "Sat",
   "theme": "Garage sale",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 85,
+  "measured": "Hard",
+  "clearRate": 17,
+  "centerOk": true,
+  "botHeight": 176,
   "objects": [
-   "crate",
-   "skateboard",
-   "paintcan",
-   "brick",
-   "paintcan",
-   "amp",
-   "shoebox",
-   "crate"
+   "can",
+   "lantern",
+   "cooler",
+   "book",
+   "block",
+   "printer",
+   "stapler",
+   "rollingpin"
   ],
-  "rerolls": 11,
-  "best": 127
+  "rerolls": 30,
+  "best": 108
  },
  {
   "day": 6,
@@ -123,19 +123,19 @@
   "measured": "Hard",
   "clearRate": 13,
   "centerOk": false,
-  "botHeight": 88,
+  "botHeight": 57,
   "objects": [
-   "paintcan",
-   "brick",
-   "skateboard",
+   "dumbbell",
    "candle",
-   "lantern",
-   "brick",
-   "book",
-   "plank"
+   "keyboard",
+   "lunchbox",
+   "mittens",
+   "mug",
+   "skateboard",
+   "towel"
   ],
-  "rerolls": 13,
-  "best": 128
+  "rerolls": 8,
+  "best": 93
  },
  {
   "day": 7,
@@ -144,21 +144,21 @@
   "theme": "Kitchen week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 58,
+  "clearRate": 63,
   "centerOk": true,
-  "botHeight": 98,
+  "botHeight": 136,
   "objects": [
-   "crate",
-   "crate",
-   "mug",
    "toaster",
-   "shoebox",
-   "toaster",
-   "book",
-   "cheese"
+   "can",
+   "cereal",
+   "pizzabox",
+   "cutboard",
+   "plates",
+   "butter",
+   "rollingpin"
   ],
-  "rerolls": 11,
-  "best": 199
+  "rerolls": 1,
+  "best": 136
  },
  {
   "day": 8,
@@ -167,21 +167,21 @@
   "theme": "Kitchen week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
+  "clearRate": 67,
   "centerOk": true,
-  "botHeight": 108,
+  "botHeight": 56,
   "objects": [
-   "rollingpin",
-   "crate",
-   "toaster",
-   "rollingpin",
-   "pan",
-   "toaster",
    "shoebox",
-   "crate"
+   "brick",
+   "keyboard",
+   "amp",
+   "blanket",
+   "log",
+   "crate",
+   "cheese"
   ],
-  "rerolls": 13,
-  "best": 105
+  "rerolls": 3,
+  "best": 106
  },
  {
   "day": 9,
@@ -190,21 +190,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 100,
+  "botHeight": 75,
   "objects": [
-   "book",
-   "rollingpin",
-   "brick",
-   "mug",
-   "rollingpin",
+   "plates",
+   "cereal",
    "toaster",
-   "toaster",
-   "egg"
+   "butter",
+   "pillow",
+   "kettlebell",
+   "sled",
+   "cutboard"
   ],
-  "rerolls": 5,
-  "best": 93
+  "rerolls": 14,
+  "best": 118
  },
  {
   "day": 10,
@@ -212,22 +212,22 @@
   "weekday": "Thu",
   "theme": "Kitchen week",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
+  "measured": "Hard",
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 56,
+  "botHeight": 49,
   "objects": [
-   "toaster",
+   "pizzabox",
+   "shoebox",
+   "cheese",
    "crate",
-   "rollingpin",
-   "mug",
-   "rollingpin",
    "book",
-   "toaster",
-   "egg"
+   "skateboard",
+   "brick",
+   "mug"
   ],
-  "rerolls": 8,
-  "best": 106
+  "rerolls": 30,
+  "best": 92
  },
  {
   "day": 11,
@@ -236,21 +236,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
+  "clearRate": 42,
   "centerOk": true,
-  "botHeight": 147,
+  "botHeight": 63,
   "objects": [
-   "toaster",
-   "can",
-   "toaster",
-   "can",
-   "brick",
-   "rollingpin",
-   "plank",
-   "pan"
+   "surfboard",
+   "sled",
+   "cooler",
+   "flipflop",
+   "mittens",
+   "boardgame",
+   "folders",
+   "cinder"
   ],
-  "rerolls": 6,
-  "best": 149
+  "rerolls": 4,
+  "best": 126
  },
  {
   "day": 12,
@@ -259,21 +259,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
+  "clearRate": 29,
   "centerOk": true,
-  "botHeight": 95,
+  "botHeight": 54,
   "objects": [
-   "book",
+   "pillow",
    "rollingpin",
-   "mug",
-   "brick",
-   "toaster",
-   "toaster",
+   "lunchbox",
+   "stove",
+   "can",
+   "lego",
    "book",
-   "cheese"
+   "tissue"
   ],
-  "rerolls": 12,
-  "best": 128
+  "rerolls": 3,
+  "best": 90
  },
  {
   "day": 13,
@@ -282,21 +282,21 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
+  "clearRate": 21,
   "centerOk": true,
-  "botHeight": 67,
+  "botHeight": 70,
   "objects": [
-   "book",
-   "rollingpin",
-   "can",
+   "paper",
+   "mittens",
+   "surfboard",
    "mug",
-   "toaster",
-   "crate",
-   "rollingpin",
-   "toaster"
+   "printer",
+   "log",
+   "plank",
+   "blanket"
   ],
-  "rerolls": 22,
-  "best": 96
+  "rerolls": 1,
+  "best": 79
  },
  {
   "day": 14,
@@ -305,21 +305,21 @@
   "theme": "Holiday wrapping",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 71,
+  "clearRate": 50,
   "centerOk": true,
-  "botHeight": 76,
+  "botHeight": 83,
   "objects": [
-   "pillow",
+   "can",
    "tissue",
+   "laptop",
    "gift",
-   "gift",
-   "brick",
-   "tissue",
-   "book",
-   "globe"
+   "sweater",
+   "cookietin",
+   "cutboard",
+   "candle"
   ],
-  "rerolls": 7,
-  "best": 111
+  "rerolls": 18,
+  "best": 91
  },
  {
   "day": 15,
@@ -328,21 +328,21 @@
   "theme": "Holiday wrapping",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 71,
-  "centerOk": false,
-  "botHeight": 72,
+  "clearRate": 63,
+  "centerOk": true,
+  "botHeight": 108,
   "objects": [
-   "pillow",
-   "pillow",
-   "crate",
-   "crate",
-   "gift",
    "log",
-   "gift",
-   "brick"
+   "blanket",
+   "shoebox",
+   "picbook",
+   "brick",
+   "jug",
+   "crate",
+   "spike"
   ],
-  "rerolls": 6,
-  "best": 124
+  "rerolls": 11,
+  "best": 142
  },
  {
   "day": 16,
@@ -351,21 +351,21 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 59,
+  "botHeight": 144,
   "objects": [
+   "printer",
+   "candle",
    "gift",
-   "brick",
-   "tissue",
-   "gift",
-   "tissue",
-   "log",
+   "cookietin",
    "pillow",
-   "log"
+   "sled",
+   "folders",
+   "sweater"
   ],
-  "rerolls": 17,
-  "best": 142
+  "rerolls": 6,
+  "best": 143
  },
  {
   "day": 17,
@@ -373,22 +373,22 @@
   "weekday": "Thu",
   "theme": "Holiday wrapping",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 99,
+  "measured": "Easy",
+  "clearRate": 100,
+  "centerOk": true,
+  "botHeight": 142,
   "objects": [
-   "gift",
-   "tissue",
-   "gift",
-   "tissue",
-   "log",
+   "shoebox",
+   "rollingpin",
+   "book",
+   "crate",
    "brick",
-   "candle",
-   "pinecone"
+   "yogablock",
+   "plank",
+   "flipflop"
   ],
-  "rerolls": 22,
-  "best": 153
+  "rerolls": 30,
+  "best": 169
  },
  {
   "day": 18,
@@ -397,21 +397,21 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": true,
-  "botHeight": 80,
+  "clearRate": 38,
+  "centerOk": false,
+  "botHeight": 83,
   "objects": [
-   "book",
-   "gift",
-   "tissue",
-   "tissue",
-   "gift",
-   "log",
-   "candle",
-   "teapot"
+   "skateboard",
+   "lego",
+   "picnic",
+   "stove",
+   "mittens",
+   "plates",
+   "thermos",
+   "sled"
   ],
-  "rerolls": 26,
-  "best": 168
+  "rerolls": 8,
+  "best": 117
  },
  {
   "day": 19,
@@ -420,21 +420,21 @@
   "theme": "Holiday wrapping",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 84,
+  "botHeight": 138,
   "objects": [
-   "candle",
-   "brick",
-   "gift",
-   "gift",
    "pillow",
-   "log",
+   "cinder",
+   "can",
+   "mug",
+   "cereal",
+   "folders",
    "tissue",
-   "tissue"
+   "book"
   ],
-  "rerolls": 21,
-  "best": 112
+  "rerolls": 19,
+  "best": 123
  },
  {
   "day": 20,
@@ -443,21 +443,21 @@
   "theme": "Holiday wrapping",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 21,
-  "centerOk": true,
-  "botHeight": 81,
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 77,
   "objects": [
-   "pillow",
-   "gift",
-   "pillow",
-   "gift",
+   "blanket",
+   "rollingpin",
+   "mittens",
+   "lego",
+   "stove",
    "log",
-   "candle",
-   "tissue",
-   "tissue"
+   "dumbbell",
+   "flipflop"
   ],
-  "rerolls": 7,
-  "best": 113
+  "rerolls": 1,
+  "best": 93
  },
  {
   "day": 21,
@@ -466,21 +466,21 @@
   "theme": "Cabin by the fire",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 79,
+  "clearRate": 50,
   "centerOk": true,
-  "botHeight": 66,
+  "botHeight": 180,
   "objects": [
-   "log",
-   "gift",
    "tissue",
    "cooler",
-   "cooler",
-   "crate",
-   "log",
-   "gift"
+   "gift",
+   "plank",
+   "picnic",
+   "boardgame",
+   "thermos",
+   "cookietin"
   ],
-  "rerolls": 9,
-  "best": 126
+  "rerolls": 23,
+  "best": 204
  },
  {
   "day": 22,
@@ -489,21 +489,21 @@
   "theme": "Cabin by the fire",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 92,
+  "clearRate": 100,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 78,
   "objects": [
-   "pillow",
-   "log",
-   "cooler",
-   "cooler",
-   "crate",
+   "sweater",
    "brick",
-   "pillow",
-   "tissue"
+   "shoebox",
+   "crate",
+   "blanket",
+   "towel",
+   "log",
+   "lantern"
   ],
-  "rerolls": 13,
-  "best": 140
+  "rerolls": 27,
+  "best": 102
  },
  {
   "day": 23,
@@ -511,22 +511,22 @@
   "weekday": "Wed",
   "theme": "Cabin by the fire",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 46,
+  "measured": "Easy",
+  "clearRate": 100,
   "centerOk": true,
-  "botHeight": 77,
+  "botHeight": 79,
   "objects": [
-   "book",
    "gift",
-   "cooler",
-   "crate",
    "log",
-   "tissue",
-   "candle",
-   "log"
+   "cooler",
+   "boogie",
+   "boardgame",
+   "sled",
+   "pillow",
+   "cookietin"
   ],
-  "rerolls": 17,
-  "best": 122
+  "rerolls": 30,
+  "best": 85
  },
  {
   "day": 24,
@@ -535,21 +535,21 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
-  "centerOk": false,
-  "botHeight": 77,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 197,
   "objects": [
-   "gift",
-   "pan",
-   "tissue",
+   "crate",
+   "brick",
    "shoebox",
    "plank",
+   "book",
    "lantern",
-   "lantern",
-   "gift"
+   "sweater",
+   "candle"
   ],
-  "rerolls": 1,
-  "best": 142
+  "rerolls": 10,
+  "best": 201
  },
  {
   "day": 25,
@@ -557,22 +557,22 @@
   "weekday": "Fri",
   "theme": "Cabin by the fire",
   "target": "Medium",
-  "measured": "Easy",
-  "clearRate": 79,
+  "measured": "Medium",
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 70,
+  "botHeight": 163,
   "objects": [
-   "tissue",
-   "pillow",
-   "pillow",
-   "shoebox",
-   "cooler",
-   "log",
-   "cooler",
-   "shoebox"
+   "dice",
+   "thermos",
+   "mittens",
+   "picnic",
+   "picbook",
+   "stove",
+   "sled",
+   "flipflop"
   ],
-  "rerolls": 30,
-  "best": 109
+  "rerolls": 7,
+  "best": 87
  },
  {
   "day": 26,
@@ -581,21 +581,21 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
-  "centerOk": false,
-  "botHeight": 85,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 98,
   "objects": [
-   "shoebox",
-   "gift",
-   "cooler",
-   "shoebox",
+   "castle",
+   "pillow",
    "book",
-   "candle",
-   "gift",
-   "teapot"
+   "jug",
+   "tissue",
+   "amp",
+   "paintcan",
+   "can"
   ],
-  "rerolls": 29,
-  "best": 203
+  "rerolls": 22,
+  "best": 112
  },
  {
   "day": 27,
@@ -604,21 +604,21 @@
   "theme": "Cabin by the fire",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 21,
-  "centerOk": true,
-  "botHeight": 230,
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 60,
   "objects": [
-   "plank",
-   "book",
-   "cooler",
-   "cooler",
-   "lantern",
-   "book",
-   "tissue",
-   "candle"
+   "skateboard",
+   "log",
+   "kettlebell",
+   "surfboard",
+   "toychest",
+   "stove",
+   "blanket",
+   "mittens"
   ],
-  "rerolls": 3,
-  "best": 210
+  "rerolls": 23,
+  "best": 86
  },
  {
   "day": 28,
@@ -627,21 +627,21 @@
   "theme": "New Year clean-out",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 54,
+  "clearRate": 92,
   "centerOk": true,
-  "botHeight": 100,
+  "botHeight": 49,
   "objects": [
-   "book",
-   "pillow",
-   "crate",
-   "paintcan",
-   "brick",
-   "crate",
-   "shoebox",
-   "toycar"
+   "pizzabox",
+   "cutboard",
+   "keyboard",
+   "picnic",
+   "rollingpin",
+   "gift",
+   "gymbag",
+   "cheese"
   ],
-  "rerolls": 1,
-  "best": 187
+  "rerolls": 6,
+  "best": 78
  },
  {
   "day": 29,
@@ -650,21 +650,21 @@
   "theme": "New Year clean-out",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
-  "centerOk": false,
-  "botHeight": 70,
+  "clearRate": 100,
+  "centerOk": true,
+  "botHeight": 94,
   "objects": [
-   "laptop",
-   "amp",
-   "book",
-   "shoebox",
-   "log",
-   "brick",
-   "flipflop",
-   "mug"
+   "towel",
+   "plates",
+   "binder",
+   "tissue",
+   "boardgame",
+   "plank",
+   "sweater",
+   "flipflop"
   ],
-  "rerolls": 8,
-  "best": 151
+  "rerolls": 2,
+  "best": 107
  },
  {
   "day": 30,
@@ -673,21 +673,21 @@
   "theme": "New Year clean-out",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 61,
+  "botHeight": 120,
   "objects": [
-   "pillow",
-   "book",
-   "shoebox",
-   "amp",
-   "rollingpin",
-   "book",
-   "egg",
-   "cheese"
+   "folders",
+   "boogie",
+   "cooler",
+   "castle",
+   "toolbox",
+   "gift",
+   "can",
+   "pillow"
   ],
-  "rerolls": 43,
-  "best": 101
+  "rerolls": 29,
+  "best": 142
  },
  {
   "day": 31,
@@ -695,22 +695,22 @@
   "weekday": "Thu",
   "theme": "New Year clean-out",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
+  "measured": "Hard",
+  "clearRate": 17,
   "centerOk": true,
-  "botHeight": 94,
+  "botHeight": 95,
   "objects": [
-   "gift",
-   "pillow",
-   "crate",
+   "towel",
+   "toaster",
+   "sweater",
+   "candle",
+   "yogablock",
    "brick",
-   "toycar",
-   "crate",
-   "spike",
-   "tissue"
+   "mug",
+   "lantern"
   ],
-  "rerolls": 5,
-  "best": 117
+  "rerolls": 30,
+  "best": 78
  },
  {
   "day": 32,
@@ -718,22 +718,22 @@
   "weekday": "Fri",
   "theme": "New Year clean-out",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
+  "measured": "Easy",
+  "clearRate": 92,
   "centerOk": true,
-  "botHeight": 100,
+  "botHeight": 70,
   "objects": [
-   "gift",
-   "bucket",
-   "tissue",
-   "log",
-   "cone",
+   "keyboard",
+   "cooler",
    "crate",
-   "football",
-   "flipflop"
+   "rollingpin",
+   "log",
+   "plank",
+   "cookietin",
+   "battery"
   ],
-  "rerolls": 32,
-  "best": 114
+  "rerolls": 30,
+  "best": 126
  },
  {
   "day": 33,
@@ -741,22 +741,22 @@
   "weekday": "Sat",
   "theme": "New Year clean-out",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 95,
+  "measured": "Easy",
+  "clearRate": 50,
+  "centerOk": false,
+  "botHeight": 70,
   "objects": [
-   "surfboard",
-   "book",
-   "crate",
-   "log",
-   "tissue",
+   "pizzabox",
+   "skateboard",
    "laptop",
-   "lantern",
-   "dice"
+   "toychest",
+   "yogablock",
+   "picnic",
+   "cheese",
+   "toycar"
   ],
-  "rerolls": 6,
-  "best": 115
+  "rerolls": 30,
+  "best": 118
  },
  {
   "day": 34,
@@ -764,22 +764,22 @@
   "weekday": "Sun",
   "theme": "New Year clean-out",
   "target": "Hard",
-  "measured": "Medium",
-  "clearRate": 38,
+  "measured": "Hard",
+  "clearRate": 13,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 71,
   "objects": [
-   "crate",
-   "cooler",
-   "dumbbell",
-   "mug",
-   "toycar",
-   "surfboard",
-   "book",
-   "lunchbox"
+   "lantern",
+   "tissue",
+   "boogie",
+   "battery",
+   "cinder",
+   "flipflop",
+   "pillow",
+   "sled"
   ],
-  "rerolls": 30,
-  "best": 130
+  "rerolls": 20,
+  "best": 91
  },
  {
   "day": 35,
@@ -788,21 +788,21 @@
   "theme": "Training week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 96,
+  "clearRate": 58,
   "centerOk": true,
-  "botHeight": 168,
+  "botHeight": 175,
   "objects": [
-   "shoebox",
-   "shoebox",
-   "crate",
+   "jug",
+   "book",
    "crate",
    "brick",
-   "spike",
-   "dumbbell",
-   "brick"
+   "shoebox",
+   "gymbag",
+   "skateboard",
+   "spike"
   ],
-  "rerolls": 1,
-  "best": 193
+  "rerolls": 8,
+  "best": 104
  },
  {
   "day": 36,
@@ -810,22 +810,22 @@
   "weekday": "Tue",
   "theme": "Training week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 54,
-  "centerOk": true,
-  "botHeight": 84,
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": false,
+  "botHeight": 62,
   "objects": [
-   "skateboard",
-   "shoebox",
-   "crate",
-   "skateboard",
-   "crate",
+   "gift",
+   "kettlebell",
+   "cookietin",
+   "butter",
+   "laptop",
+   "printer",
    "dumbbell",
-   "shoebox",
-   "book"
+   "records"
   ],
-  "rerolls": 3,
-  "best": 100
+  "rerolls": 30,
+  "best": 68
  },
  {
   "day": 37,
@@ -834,21 +834,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": false,
-  "botHeight": 56,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 99,
   "objects": [
+   "gymbag",
+   "log",
    "shoebox",
-   "dumbbell",
-   "brick",
-   "skateboard",
-   "dumbbell",
-   "crate",
-   "shoebox",
-   "book"
+   "cereal",
+   "jug",
+   "book",
+   "sled",
+   "spike"
   ],
-  "rerolls": 9,
-  "best": 124
+  "rerolls": 22,
+  "best": 170
  },
  {
   "day": 38,
@@ -859,19 +859,19 @@
   "measured": "Medium",
   "clearRate": 25,
   "centerOk": false,
-  "botHeight": 84,
+  "botHeight": 76,
   "objects": [
-   "spike",
-   "skateboard",
-   "book",
-   "crate",
-   "shoebox",
-   "shoebox",
-   "skateboard",
-   "crate"
+   "butter",
+   "kettlebell",
+   "folders",
+   "surfboard",
+   "dumbbell",
+   "yogablock",
+   "brick",
+   "paintcan"
   ],
-  "rerolls": 1,
-  "best": 135
+  "rerolls": 24,
+  "best": 87
  },
  {
   "day": 39,
@@ -879,22 +879,22 @@
   "weekday": "Fri",
   "theme": "Training week",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 42,
+  "measured": "Easy",
+  "clearRate": 88,
   "centerOk": true,
-  "botHeight": 59,
+  "botHeight": 85,
   "objects": [
-   "skateboard",
-   "skateboard",
+   "plank",
+   "plates",
    "crate",
-   "brick",
-   "dumbbell",
-   "brick",
-   "shoebox",
-   "shoebox"
+   "blanket",
+   "cookietin",
+   "printer",
+   "lantern",
+   "sled"
   ],
-  "rerolls": 2,
-  "best": 139
+  "rerolls": 30,
+  "best": 104
  },
  {
   "day": 40,
@@ -903,21 +903,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
-  "centerOk": false,
-  "botHeight": 103,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 96,
   "objects": [
+   "cooler",
    "skateboard",
-   "book",
-   "crate",
-   "dumbbell",
-   "shoebox",
-   "shoebox",
-   "dumbbell",
-   "brick"
+   "yogablock",
+   "toycar",
+   "cutboard",
+   "lego",
+   "boogie",
+   "mug"
   ],
-  "rerolls": 3,
-  "best": 169
+  "rerolls": 13,
+  "best": 83
  },
  {
   "day": 41,
@@ -927,20 +927,20 @@
   "target": "Hard",
   "measured": "Hard",
   "clearRate": 13,
-  "centerOk": false,
-  "botHeight": 105,
+  "centerOk": true,
+  "botHeight": 55,
   "objects": [
-   "dumbbell",
-   "spike",
-   "brick",
-   "shoebox",
-   "shoebox",
-   "brick",
-   "spike",
-   "skateboard"
+   "cheese",
+   "thermos",
+   "laptop",
+   "sled",
+   "gift",
+   "surfboard",
+   "cereal",
+   "block"
   ],
-  "rerolls": 10,
-  "best": 92
+  "rerolls": 8,
+  "best": 100
  },
  {
   "day": 42,
@@ -949,21 +949,21 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 67,
+  "clearRate": 71,
   "centerOk": true,
-  "botHeight": 118,
+  "botHeight": 95,
   "objects": [
-   "book",
-   "lunchbox",
-   "laptop",
-   "book",
-   "paper",
    "tissue",
+   "lunchbox",
    "mug",
-   "mug"
+   "keyboard",
+   "paper",
+   "binder",
+   "folders",
+   "skateboard"
   ],
-  "rerolls": 4,
-  "best": 82
+  "rerolls": 7,
+  "best": 111
  },
  {
   "day": 43,
@@ -972,21 +972,21 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 75,
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 94,
+  "botHeight": 141,
   "objects": [
-   "tissue",
+   "can",
+   "crate",
+   "printer",
+   "stapler",
    "book",
-   "mug",
-   "lunchbox",
-   "book",
+   "dumbbell",
    "laptop",
-   "lunchbox",
-   "mug"
+   "shoebox"
   ],
-  "rerolls": 7,
-  "best": 164
+  "rerolls": 17,
+  "best": 141
  },
  {
   "day": 44,
@@ -997,19 +997,19 @@
   "measured": "Medium",
   "clearRate": 33,
   "centerOk": true,
-  "botHeight": 67,
+  "botHeight": 72,
   "objects": [
-   "laptop",
+   "lantern",
+   "rollingpin",
    "lunchbox",
-   "book",
-   "laptop",
-   "mug",
-   "book",
-   "mug",
-   "paper"
+   "paper",
+   "tissue",
+   "flipflop",
+   "keyboard",
+   "binder"
   ],
-  "rerolls": 4,
-  "best": 90
+  "rerolls": 27,
+  "best": 102
  },
  {
   "day": 45,
@@ -1019,20 +1019,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 92,
+  "centerOk": true,
+  "botHeight": 83,
   "objects": [
-   "laptop",
-   "mug",
+   "stapler",
+   "log",
    "book",
-   "tissue",
-   "mug",
-   "laptop",
-   "bracket",
-   "book"
+   "shoebox",
+   "candle",
+   "plank",
+   "brick",
+   "folders"
   ],
-  "rerolls": 8,
-  "best": 108
+  "rerolls": 23,
+  "best": 49
  },
  {
   "day": 46,
@@ -1040,22 +1040,22 @@
   "weekday": "Fri",
   "theme": "Back to the office",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": false,
-  "botHeight": 129,
+  "measured": "Easy",
+  "clearRate": 83,
+  "centerOk": true,
+  "botHeight": 106,
   "objects": [
-   "brick",
-   "lunchbox",
-   "mug",
-   "paper",
-   "mug",
-   "book",
-   "book",
-   "paper"
+   "sweater",
+   "rollingpin",
+   "pillow",
+   "crate",
+   "printer",
+   "toolbox",
+   "records",
+   "flipflop"
   ],
-  "rerolls": 8,
-  "best": 153
+  "rerolls": 30,
+  "best": 96
  },
  {
   "day": 47,
@@ -1064,21 +1064,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": true,
-  "botHeight": 110,
+  "clearRate": 25,
+  "centerOk": false,
+  "botHeight": 194,
   "objects": [
-   "book",
+   "plank",
+   "brick",
+   "cooler",
    "mug",
-   "tissue",
-   "paper",
-   "book",
-   "tissue",
-   "mug",
-   "lamp"
+   "candle",
+   "stove",
+   "block",
+   "cutboard"
   ],
-  "rerolls": 3,
-  "best": 176
+  "rerolls": 22,
+  "best": 208
  },
  {
   "day": 48,
@@ -1086,22 +1086,22 @@
   "weekday": "Sun",
   "theme": "Back to the office",
   "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 21,
+  "measured": "Medium",
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 58,
+  "botHeight": 45,
   "objects": [
-   "book",
-   "mug",
-   "lunchbox",
-   "mug",
-   "toycar",
-   "crate",
    "laptop",
-   "pillow"
+   "toycar",
+   "blanket",
+   "sled",
+   "dumbbell",
+   "castle",
+   "pizzabox",
+   "paintcan"
   ],
-  "rerolls": 3,
-  "best": 98
+  "rerolls": 30,
+  "best": 85
  },
  {
   "day": 49,
@@ -1110,21 +1110,21 @@
   "theme": "Kids' room",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 88,
+  "clearRate": 50,
   "centerOk": true,
-  "botHeight": 90,
+  "botHeight": 57,
   "objects": [
-   "amp",
-   "shoebox",
    "skateboard",
-   "lunchbox",
-   "shoebox",
+   "boardgame",
+   "amp",
+   "dice",
    "pillow",
-   "book",
-   "brick"
+   "picbook",
+   "block",
+   "lunchbox"
   ],
-  "rerolls": 26,
-  "best": 177
+  "rerolls": 1,
+  "best": 89
  },
  {
   "day": 50,
@@ -1133,21 +1133,21 @@
   "theme": "Kids' room",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
+  "clearRate": 100,
   "centerOk": true,
-  "botHeight": 74,
+  "botHeight": 189,
   "objects": [
-   "skateboard",
-   "dice",
-   "amp",
-   "amp",
-   "skateboard",
-   "brick",
-   "pillow",
-   "lunchbox"
+   "log",
+   "toychest",
+   "shoebox",
+   "book",
+   "crate",
+   "lego",
+   "yogablock",
+   "toycar"
   ],
-  "rerolls": 43,
-  "best": 103
+  "rerolls": 10,
+  "best": 189
  },
  {
   "day": 51,
@@ -1156,21 +1156,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 42,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 101,
   "objects": [
    "lunchbox",
-   "skateboard",
-   "pillow",
+   "sled",
+   "boardgame",
+   "picbook",
+   "dice",
    "amp",
-   "amp",
-   "toycar",
-   "crate",
-   "lunchbox"
+   "mug",
+   "skateboard"
   ],
-  "rerolls": 3,
-  "best": 117
+  "rerolls": 13,
+  "best": 143
  },
  {
   "day": 52,
@@ -1181,19 +1181,19 @@
   "measured": "Medium",
   "clearRate": 33,
   "centerOk": true,
-  "botHeight": 63,
+  "botHeight": 61,
   "objects": [
-   "lunchbox",
-   "dice",
-   "pillow",
-   "amp",
-   "skateboard",
-   "dice",
-   "lunchbox",
-   "toycar"
+   "flipflop",
+   "log",
+   "shoebox",
+   "can",
+   "lego",
+   "toychest",
+   "brick",
+   "book"
   ],
-  "rerolls": 6,
-  "best": 100
+  "rerolls": 9,
+  "best": 130
  },
  {
   "day": 53,
@@ -1202,21 +1202,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": true,
-  "botHeight": 114,
+  "clearRate": 38,
+  "centerOk": false,
+  "botHeight": 105,
   "objects": [
-   "dice",
-   "brick",
+   "printer",
    "pillow",
-   "book",
-   "skateboard",
-   "pillow",
-   "lunchbox",
-   "lunchbox"
+   "crate",
+   "surfboard",
+   "dumbbell",
+   "butter",
+   "mittens",
+   "binder"
   ],
-  "rerolls": 30,
-  "best": 88
+  "rerolls": 12,
+  "best": 97
  },
  {
   "day": 54,
@@ -1224,22 +1224,22 @@
   "weekday": "Sat",
   "theme": "Kids' room",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 29,
-  "centerOk": true,
-  "botHeight": 89,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": false,
+  "botHeight": 194,
   "objects": [
-   "skateboard",
-   "skateboard",
-   "pillow",
-   "amp",
-   "dice",
+   "block",
+   "thermos",
+   "mug",
    "brick",
-   "amp",
-   "dice"
+   "picnic",
+   "paintcan",
+   "plank",
+   "plates"
   ],
-  "rerolls": 11,
-  "best": 97
+  "rerolls": 30,
+  "best": 177
  },
  {
   "day": 55,
@@ -1248,21 +1248,21 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 76,
+  "botHeight": 105,
   "objects": [
+   "rollingpin",
+   "boogie",
+   "flipflop",
+   "cinder",
+   "cooler",
    "toycar",
-   "skateboard",
-   "amp",
-   "crate",
-   "dice",
-   "toycar",
-   "book",
-   "pillow"
+   "cereal",
+   "lantern"
   ],
-  "rerolls": 3,
-  "best": 98
+  "rerolls": 4,
+  "best": 112
  },
  {
   "day": 56,
@@ -1271,21 +1271,21 @@
   "theme": "Summer dreaming",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 100,
+  "clearRate": 79,
   "centerOk": true,
-  "botHeight": 193,
+  "botHeight": 161,
   "objects": [
-   "cooler",
-   "book",
-   "brick",
-   "cooler",
-   "shoebox",
-   "log",
-   "shoebox",
-   "bucket"
+   "boardgame",
+   "picnic",
+   "towel",
+   "castle",
+   "stove",
+   "lunchbox",
+   "blanket",
+   "plank"
   ],
-  "rerolls": 7,
-  "best": 184
+  "rerolls": 20,
+  "best": 201
  },
  {
   "day": 57,
@@ -1293,22 +1293,22 @@
   "weekday": "Tue",
   "theme": "Summer dreaming",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 58,
+  "measured": "Medium",
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 96,
+  "botHeight": 180,
   "objects": [
-   "cooler",
-   "flipflop",
+   "binder",
+   "crate",
    "shoebox",
-   "log",
-   "flipflop",
-   "brick",
    "cooler",
-   "brick"
+   "candle",
+   "book",
+   "thermos",
+   "boogie"
   ],
-  "rerolls": 8,
-  "best": 91
+  "rerolls": 30,
+  "best": 221
  },
  {
   "day": 58,
@@ -1317,21 +1317,21 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 145,
+  "botHeight": 85,
   "objects": [
-   "log",
-   "candle",
-   "shoebox",
-   "cooler",
-   "flipflop",
-   "crate",
-   "cooler",
-   "brick"
+   "surfboard",
+   "paintcan",
+   "boardgame",
+   "castle",
+   "towel",
+   "blanket",
+   "lantern",
+   "stove"
   ],
-  "rerolls": 13,
-  "best": 159
+  "rerolls": 23,
+  "best": 124
  },
  {
   "day": 59,
@@ -1341,20 +1341,20 @@
   "target": "Medium",
   "measured": "Hard",
   "clearRate": 21,
-  "centerOk": false,
-  "botHeight": 119,
+  "centerOk": true,
+  "botHeight": 138,
   "objects": [
-   "crate",
-   "flipflop",
-   "cooler",
-   "plank",
-   "cooler",
+   "cereal",
+   "log",
+   "keyboard",
+   "book",
+   "candle",
    "brick",
-   "crate",
-   "surfboard"
+   "shoebox",
+   "flipflop"
   ],
   "rerolls": 30,
-  "best": 105
+  "best": 93
  },
  {
   "day": 60,
@@ -1363,21 +1363,21 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 108,
+  "botHeight": 100,
   "objects": [
+   "sweater",
+   "lunchbox",
+   "block",
+   "skateboard",
    "crate",
-   "book",
-   "flipflop",
-   "cooler",
-   "cooler",
-   "brick",
+   "can",
    "surfboard",
-   "log"
+   "stapler"
   ],
   "rerolls": 5,
-  "best": 97
+  "best": 93
  },
  {
   "day": 61,
@@ -1387,20 +1387,20 @@
   "target": "Medium",
   "measured": "Easy",
   "clearRate": 75,
-  "centerOk": false,
-  "botHeight": 202,
+  "centerOk": true,
+  "botHeight": 201,
   "objects": [
-   "plank",
-   "cooler",
+   "printer",
+   "picnic",
    "brick",
-   "flipflop",
-   "book",
-   "book",
+   "binder",
    "log",
-   "cooler"
+   "toolbox",
+   "thermos",
+   "plank"
   ],
   "rerolls": 30,
-  "best": 174
+  "best": 202
  },
  {
   "day": 62,
@@ -1410,20 +1410,20 @@
   "target": "Hard",
   "measured": "Hard",
   "clearRate": 13,
-  "centerOk": false,
-  "botHeight": 151,
+  "centerOk": true,
+  "botHeight": 91,
   "objects": [
+   "boogie",
+   "cereal",
    "cooler",
+   "mug",
+   "flipflop",
+   "jug",
    "lantern",
-   "cooler",
-   "book",
-   "lantern",
-   "book",
-   "log",
-   "plank"
+   "pillow"
   ],
-  "rerolls": 8,
-  "best": 112
+  "rerolls": 30,
+  "best": 131
  },
  {
   "day": 63,
@@ -1432,21 +1432,21 @@
   "theme": "Snow day",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 67,
+  "clearRate": 83,
   "centerOk": true,
-  "botHeight": 84,
+  "botHeight": 69,
   "objects": [
-   "gift",
+   "cookietin",
    "tissue",
-   "book",
-   "shoebox",
+   "blanket",
    "gift",
-   "tissue",
-   "pillow",
-   "globe"
+   "sweater",
+   "sled",
+   "mittens",
+   "toycar"
   ],
-  "rerolls": 8,
-  "best": 114
+  "rerolls": 7,
+  "best": 87
  },
  {
   "day": 64,
@@ -1455,21 +1455,21 @@
   "theme": "Snow day",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
+  "clearRate": 79,
   "centerOk": true,
-  "botHeight": 84,
+  "botHeight": 204,
   "objects": [
-   "gift",
-   "log",
-   "gift",
    "shoebox",
-   "tissue",
-   "tissue",
-   "log",
-   "globe"
+   "folders",
+   "book",
+   "printer",
+   "crate",
+   "lunchbox",
+   "pillow",
+   "candle"
   ],
-  "rerolls": 12,
-  "best": 145
+  "rerolls": 6,
+  "best": 198
  },
  {
   "day": 65,
@@ -1480,19 +1480,19 @@
   "measured": "Medium",
   "clearRate": 25,
   "centerOk": true,
-  "botHeight": 52,
+  "botHeight": 46,
   "objects": [
-   "candle",
-   "pinecone",
+   "mittens",
+   "blanket",
+   "sled",
+   "cookietin",
    "tissue",
-   "crate",
-   "tissue",
-   "gift",
-   "log",
+   "plank",
+   "dumbbell",
    "gift"
   ],
-  "rerolls": 21,
-  "best": 112
+  "rerolls": 10,
+  "best": 60
  },
  {
   "day": 66,
@@ -1501,21 +1501,21 @@
   "theme": "Snow day",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 77,
+  "botHeight": 82,
   "objects": [
-   "plank",
-   "tissue",
-   "gift",
-   "pillow",
-   "gift",
-   "crate",
-   "tissue",
-   "pillow"
+   "candle",
+   "log",
+   "shoebox",
+   "stapler",
+   "butter",
+   "rollingpin",
+   "book",
+   "brick"
   ],
-  "rerolls": 7,
-  "best": 180
+  "rerolls": 8,
+  "best": 95
  },
  {
   "day": 67,
@@ -1524,21 +1524,21 @@
   "theme": "Snow day",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": false,
-  "botHeight": 57,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 114,
   "objects": [
-   "pinecone",
-   "candle",
-   "pillow",
-   "gift",
-   "tissue",
-   "pillow",
-   "gift",
-   "teapot"
+   "sweater",
+   "crate",
+   "folders",
+   "battery",
+   "mug",
+   "castle",
+   "amp",
+   "skateboard"
   ],
-  "rerolls": 30,
-  "best": 108
+  "rerolls": 13,
+  "best": 111
  },
  {
   "day": 68,
@@ -1547,21 +1547,21 @@
   "theme": "Snow day",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 96,
+  "botHeight": 102,
   "objects": [
-   "candle",
+   "dumbbell",
+   "jug",
+   "printer",
+   "picbook",
+   "toolbox",
    "log",
-   "shoebox",
-   "book",
-   "tissue",
-   "gift",
-   "tissue",
-   "candle"
+   "can",
+   "brick"
   ],
-  "rerolls": 25,
-  "best": 115
+  "rerolls": 9,
+  "best": 165
  },
  {
   "day": 69,
@@ -1570,21 +1570,21 @@
   "theme": "Snow day",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 17,
-  "centerOk": true,
-  "botHeight": 69,
+  "clearRate": 13,
+  "centerOk": false,
+  "botHeight": 64,
   "objects": [
-   "candle",
-   "tissue",
+   "block",
+   "flipflop",
+   "plates",
    "pillow",
-   "gift",
-   "gift",
-   "log",
-   "tissue",
-   "pillow"
+   "castle",
+   "towel",
+   "surfboard",
+   "dice"
   ],
-  "rerolls": 13,
-  "best": 114
+  "rerolls": 11,
+  "best": 87
  },
  {
   "day": 70,
@@ -1593,21 +1593,21 @@
   "theme": "Kitchen week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
+  "clearRate": 63,
   "centerOk": true,
-  "botHeight": 110,
+  "botHeight": 60,
   "objects": [
-   "crate",
-   "brick",
-   "toaster",
-   "toaster",
-   "crate",
-   "cheese",
-   "shoebox",
-   "rollingpin"
+   "cutboard",
+   "cereal",
+   "gymbag",
+   "rollingpin",
+   "pizzabox",
+   "lego",
+   "can",
+   "toaster"
   ],
-  "rerolls": 1,
-  "best": 159
+  "rerolls": 3,
+  "best": 105
  },
  {
   "day": 71,
@@ -1615,22 +1615,22 @@
   "weekday": "Tue",
   "theme": "Kitchen week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 58,
-  "centerOk": true,
-  "botHeight": 168,
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": false,
+  "botHeight": 80,
   "objects": [
+   "plates",
    "book",
-   "shoebox",
-   "toaster",
-   "toaster",
+   "gift",
+   "mug",
+   "butter",
    "crate",
-   "can",
-   "cheese",
+   "shoebox",
    "cheese"
   ],
-  "rerolls": 22,
-  "best": 187
+  "rerolls": 30,
+  "best": 179
  },
  {
   "day": 72,
@@ -1639,21 +1639,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": false,
-  "botHeight": 70,
+  "clearRate": 25,
+  "centerOk": true,
+  "botHeight": 66,
   "objects": [
-   "shoebox",
-   "can",
+   "pillow",
+   "cutboard",
+   "picnic",
    "toaster",
-   "rollingpin",
-   "brick",
-   "brick",
-   "mug",
-   "toaster"
+   "flipflop",
+   "cereal",
+   "dumbbell",
+   "pizzabox"
   ],
-  "rerolls": 6,
-  "best": 91
+  "rerolls": 7,
+  "best": 113
  },
  {
   "day": 73,
@@ -1662,21 +1662,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": true,
-  "botHeight": 76,
+  "clearRate": 46,
+  "centerOk": false,
+  "botHeight": 102,
   "objects": [
-   "crate",
-   "pan",
-   "toaster",
-   "can",
-   "toaster",
+   "log",
    "rollingpin",
-   "book",
+   "brick",
+   "toychest",
+   "cheese",
+   "shoebox",
+   "butter",
    "book"
   ],
-  "rerolls": 30,
-  "best": 122
+  "rerolls": 21,
+  "best": 90
  },
  {
   "day": 74,
@@ -1685,21 +1685,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 200,
+  "botHeight": 147,
   "objects": [
-   "toaster",
-   "toaster",
-   "can",
-   "shoebox",
-   "brick",
-   "can",
-   "shoebox",
-   "rollingpin"
+   "tissue",
+   "mug",
+   "cinder",
+   "crate",
+   "blanket",
+   "castle",
+   "boogie",
+   "thermos"
   ],
-  "rerolls": 11,
-  "best": 204
+  "rerolls": 15,
+  "best": 116
  },
  {
   "day": 75,
@@ -1708,21 +1708,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": true,
+  "clearRate": 29,
+  "centerOk": false,
   "botHeight": 92,
   "objects": [
-   "rollingpin",
-   "crate",
-   "toaster",
-   "crate",
-   "mug",
-   "toaster",
-   "pan",
-   "brick"
+   "laptop",
+   "keyboard",
+   "toycar",
+   "yogablock",
+   "stove",
+   "brick",
+   "can",
+   "plank"
   ],
-  "rerolls": 6,
-  "best": 111
+  "rerolls": 13,
+  "best": 92
  },
  {
   "day": 76,
@@ -1731,21 +1731,21 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 21,
+  "clearRate": 13,
   "centerOk": true,
-  "botHeight": 140,
+  "botHeight": 78,
   "objects": [
-   "toaster",
-   "mug",
-   "mug",
-   "can",
-   "toaster",
-   "shoebox",
-   "book",
-   "cheese"
+   "lantern",
+   "flipflop",
+   "sweater",
+   "folders",
+   "sled",
+   "dumbbell",
+   "boogie",
+   "plates"
   ],
-  "rerolls": 21,
-  "best": 192
+  "rerolls": 16,
+  "best": 135
  },
  {
   "day": 77,
@@ -1754,21 +1754,21 @@
   "theme": "Cabin by the fire",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 67,
+  "clearRate": 71,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 75,
   "objects": [
-   "cooler",
-   "tissue",
-   "gift",
-   "gift",
-   "cooler",
-   "tissue",
-   "lantern",
-   "book"
+   "boardgame",
+   "mittens",
+   "picnic",
+   "pillow",
+   "log",
+   "stove",
+   "cookietin",
+   "tissue"
   ],
-  "rerolls": 2,
-  "best": 190
+  "rerolls": 9,
+  "best": 147
  },
  {
   "day": 78,
@@ -1777,21 +1777,21 @@
   "theme": "Cabin by the fire",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 54,
+  "clearRate": 83,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 111,
   "objects": [
-   "crate",
-   "pillow",
-   "cooler",
-   "tissue",
+   "sled",
+   "plank",
+   "sweater",
+   "book",
+   "shoebox",
    "gift",
    "cooler",
-   "lantern",
-   "tissue"
+   "blanket"
   ],
-  "rerolls": 2,
-  "best": 132
+  "rerolls": 10,
+  "best": 89
  },
  {
   "day": 79,
@@ -1799,22 +1799,22 @@
   "weekday": "Wed",
   "theme": "Cabin by the fire",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": true,
-  "botHeight": 90,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": false,
+  "botHeight": 81,
   "objects": [
+   "mittens",
+   "cookietin",
+   "boardgame",
+   "picnic",
    "crate",
-   "tissue",
-   "cooler",
-   "log",
-   "cooler",
-   "crate",
-   "lantern",
-   "tissue"
+   "candle",
+   "pillow",
+   "lantern"
   ],
-  "rerolls": 9,
-  "best": 132
+  "rerolls": 30,
+  "best": 99
  },
  {
   "day": 80,
@@ -1822,22 +1822,22 @@
   "weekday": "Thu",
   "theme": "Cabin by the fire",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
+  "measured": "Easy",
+  "clearRate": 58,
   "centerOk": true,
-  "botHeight": 93,
+  "botHeight": 146,
   "objects": [
-   "log",
-   "pillow",
+   "brick",
+   "gift",
    "cooler",
    "shoebox",
-   "cooler",
-   "lantern",
-   "tissue",
-   "pan"
+   "log",
+   "toycar",
+   "book",
+   "thermos"
   ],
-  "rerolls": 25,
-  "best": 175
+  "rerolls": 30,
+  "best": 112
  },
  {
   "day": 81,
@@ -1846,21 +1846,21 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 86,
+  "botHeight": 76,
   "objects": [
-   "gift",
+   "block",
+   "blanket",
+   "crate",
    "tissue",
-   "pillow",
-   "gift",
-   "pillow",
-   "log",
-   "shoebox",
-   "shoebox"
+   "binder",
+   "flipflop",
+   "candle",
+   "spike"
   ],
-  "rerolls": 19,
-  "best": 110
+  "rerolls": 2,
+  "best": 101
  },
  {
   "day": 82,
@@ -1869,21 +1869,21 @@
   "theme": "Cabin by the fire",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 115,
+  "botHeight": 80,
   "objects": [
-   "gift",
-   "tissue",
-   "log",
-   "pillow",
-   "pillow",
-   "cooler",
-   "tissue",
-   "shoebox"
+   "brick",
+   "keyboard",
+   "plank",
+   "stove",
+   "cereal",
+   "dice",
+   "castle",
+   "thermos"
   ],
-  "rerolls": 16,
-  "best": 109
+  "rerolls": 1,
+  "best": 112
  },
  {
   "day": 83,
@@ -1894,19 +1894,19 @@
   "measured": "Hard",
   "clearRate": 17,
   "centerOk": true,
-  "botHeight": 92,
+  "botHeight": 76,
   "objects": [
-   "gift",
-   "cooler",
-   "plank",
-   "gift",
-   "candle",
-   "log",
-   "pan",
-   "brick"
+   "binder",
+   "sled",
+   "amp",
+   "lantern",
+   "mug",
+   "records",
+   "sweater",
+   "skateboard"
   ],
-  "rerolls": 9,
-  "best": 153
+  "rerolls": 1,
+  "best": 128
  },
  {
   "day": 84,
@@ -1915,21 +1915,21 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 125,
+  "botHeight": 80,
   "objects": [
-   "lunchbox",
-   "mug",
-   "lunchbox",
-   "shoebox",
-   "book",
+   "paper",
+   "log",
+   "dumbbell",
+   "folders",
+   "laptop",
    "tissue",
-   "tissue",
-   "mug"
+   "keyboard",
+   "lunchbox"
   ],
-  "rerolls": 2,
-  "best": 180
+  "rerolls": 1,
+  "best": 67
  },
  {
   "day": 85,
@@ -1938,21 +1938,21 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
+  "clearRate": 100,
   "centerOk": true,
-  "botHeight": 135,
+  "botHeight": 61,
   "objects": [
-   "lunchbox",
-   "mug",
-   "lunchbox",
+   "skateboard",
+   "stapler",
+   "printer",
+   "plates",
    "book",
-   "paper",
-   "book",
-   "mug",
-   "paper"
+   "shoebox",
+   "boardgame",
+   "mug"
   ],
-  "rerolls": 7,
-  "best": 153
+  "rerolls": 2,
+  "best": 101
  },
  {
   "day": 86,
@@ -1961,21 +1961,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 136,
+  "botHeight": 114,
   "objects": [
+   "rollingpin",
    "lunchbox",
-   "brick",
-   "bracket",
-   "mug",
-   "lunchbox",
-   "mug",
+   "crate",
    "laptop",
+   "candle",
+   "surfboard",
+   "folders",
    "paper"
   ],
-  "rerolls": 7,
-  "best": 90
+  "rerolls": 18,
+  "best": 86
  },
  {
   "day": 87,
@@ -1983,22 +1983,22 @@
   "weekday": "Thu",
   "theme": "Back to the office",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 38,
+  "measured": "Hard",
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 86,
+  "botHeight": 113,
   "objects": [
-   "mug",
    "brick",
-   "lunchbox",
-   "brick",
+   "stapler",
    "book",
-   "mug",
-   "tissue",
-   "surfboard"
+   "shoebox",
+   "flipflop",
+   "printer",
+   "thermos",
+   "spike"
   ],
-  "rerolls": 1,
-  "best": 206
+  "rerolls": 30,
+  "best": 161
  },
  {
   "day": 88,
@@ -2007,21 +2007,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 69,
+  "botHeight": 80,
   "objects": [
+   "dumbbell",
    "crate",
-   "lunchbox",
-   "mug",
-   "mug",
-   "lamp",
-   "laptop",
-   "laptop",
-   "paper"
+   "binder",
+   "sled",
+   "cinder",
+   "tissue",
+   "toychest",
+   "plank"
   ],
-  "rerolls": 8,
-  "best": 130
+  "rerolls": 3,
+  "best": 94
  },
  {
   "day": 89,
@@ -2030,21 +2030,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 42,
   "centerOk": true,
-  "botHeight": 71,
+  "botHeight": 65,
   "objects": [
-   "paper",
-   "mug",
-   "lunchbox",
-   "lunchbox",
-   "laptop",
-   "book",
-   "mug",
-   "book"
+   "kettlebell",
+   "toolbox",
+   "keyboard",
+   "brick",
+   "gymbag",
+   "rollingpin",
+   "pizzabox",
+   "candle"
   ],
-  "rerolls": 2,
-  "best": 118
+  "rerolls": 14,
+  "best": 80
  },
  {
   "day": 90,
@@ -2053,21 +2053,21 @@
   "theme": "Back to the office",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
-  "centerOk": false,
-  "botHeight": 103,
+  "clearRate": 17,
+  "centerOk": true,
+  "botHeight": 84,
   "objects": [
-   "laptop",
+   "flipflop",
+   "sled",
    "mug",
-   "lunchbox",
-   "can",
-   "plank",
-   "mug",
-   "brick",
-   "paper"
+   "picbook",
+   "gift",
+   "binder",
+   "thermos",
+   "plates"
   ],
-  "rerolls": 9,
-  "best": 101
+  "rerolls": 23,
+  "best": 90
  },
  {
   "day": 91,
@@ -2076,21 +2076,21 @@
   "theme": "Training week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 100,
+  "clearRate": 67,
   "centerOk": true,
-  "botHeight": 221,
+  "botHeight": 167,
   "objects": [
-   "book",
-   "book",
-   "brick",
-   "shoebox",
-   "crate",
-   "shoebox",
+   "jug",
+   "boardgame",
+   "yogablock",
+   "gymbag",
+   "dumbbell",
+   "folders",
    "skateboard",
-   "spike"
+   "boogie"
   ],
-  "rerolls": 3,
-  "best": 221
+  "rerolls": 5,
+  "best": 167
  },
  {
   "day": 92,
@@ -2098,22 +2098,22 @@
   "weekday": "Tue",
   "theme": "Training week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 71,
-  "centerOk": false,
-  "botHeight": 60,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 192,
   "objects": [
-   "crate",
+   "book",
+   "amp",
+   "kettlebell",
    "shoebox",
-   "crate",
-   "shoebox",
-   "skateboard",
-   "brick",
-   "football",
-   "dumbbell"
+   "printer",
+   "spike",
+   "records",
+   "plates"
   ],
-  "rerolls": 4,
-  "best": 108
+  "rerolls": 60,
+  "best": 200
  },
  {
   "day": 93,
@@ -2122,21 +2122,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
+  "clearRate": 38,
   "centerOk": false,
-  "botHeight": 141,
+  "botHeight": 72,
   "objects": [
-   "brick",
-   "spike",
-   "shoebox",
-   "dumbbell",
-   "book",
-   "dumbbell",
-   "shoebox",
-   "brick"
+   "keyboard",
+   "cinder",
+   "picnic",
+   "plates",
+   "cereal",
+   "skateboard",
+   "thermos",
+   "spike"
   ],
-  "rerolls": 3,
-  "best": 148
+  "rerolls": 5,
+  "best": 102
  },
  {
   "day": 94,
@@ -2147,19 +2147,19 @@
   "measured": "Medium",
   "clearRate": 25,
   "centerOk": false,
-  "botHeight": 128,
+  "botHeight": 126,
   "objects": [
-   "crate",
-   "shoebox",
-   "spike",
-   "plank",
-   "shoebox",
    "dumbbell",
-   "crate",
-   "brick"
+   "picbook",
+   "gymbag",
+   "jug",
+   "toaster",
+   "yogablock",
+   "kettlebell",
+   "plank"
   ],
-  "rerolls": 4,
-  "best": 101
+  "rerolls": 26,
+  "best": 105
  },
  {
   "day": 95,
@@ -2169,20 +2169,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": true,
-  "botHeight": 97,
+  "centerOk": false,
+  "botHeight": 95,
   "objects": [
-   "spike",
-   "football",
-   "book",
-   "dumbbell",
+   "records",
+   "sled",
    "crate",
-   "spike",
-   "skateboard",
-   "book"
+   "binder",
+   "candle",
+   "sweater",
+   "cutboard",
+   "cheese"
   ],
-  "rerolls": 18,
-  "best": 154
+  "rerolls": 6,
+  "best": 112
  },
  {
   "day": 96,
@@ -2191,21 +2191,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 82,
+  "clearRate": 25,
+  "centerOk": false,
+  "botHeight": 105,
   "objects": [
-   "crate",
-   "dumbbell",
-   "book",
-   "shoebox",
-   "skateboard",
-   "shoebox",
-   "crate",
-   "spike"
+   "lego",
+   "toycar",
+   "flipflop",
+   "cereal",
+   "paintcan",
+   "block",
+   "log",
+   "stapler"
   ],
-  "rerolls": 16,
-  "best": 103
+  "rerolls": 7,
+  "best": 128
  },
  {
   "day": 97,
@@ -2215,20 +2215,20 @@
   "target": "Hard",
   "measured": "Hard",
   "clearRate": 13,
-  "centerOk": false,
-  "botHeight": 98,
+  "centerOk": true,
+  "botHeight": 62,
   "objects": [
-   "dumbbell",
-   "spike",
+   "castle",
+   "mug",
+   "candle",
+   "lunchbox",
    "brick",
-   "book",
-   "skateboard",
-   "dumbbell",
-   "shoebox",
-   "shoebox"
+   "toychest",
+   "plank",
+   "paper"
   ],
-  "rerolls": 19,
-  "best": 147
+  "rerolls": 10,
+  "best": 111
  },
  {
   "day": 98,
@@ -2237,21 +2237,21 @@
   "theme": "Kids' room",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 54,
+  "clearRate": 67,
   "centerOk": true,
-  "botHeight": 70,
+  "botHeight": 82,
   "objects": [
-   "lunchbox",
-   "dice",
-   "crate",
-   "amp",
-   "lunchbox",
    "toycar",
-   "book",
-   "dice"
+   "shoebox",
+   "amp",
+   "dice",
+   "lego",
+   "skateboard",
+   "boardgame",
+   "block"
   ],
-  "rerolls": 3,
-  "best": 114
+  "rerolls": 5,
+  "best": 92
  },
  {
   "day": 99,
@@ -2260,21 +2260,21 @@
   "theme": "Kids' room",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
+  "clearRate": 88,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 168,
   "objects": [
-   "amp",
-   "amp",
-   "dice",
+   "brick",
    "book",
+   "toychest",
    "lunchbox",
-   "toycar",
-   "skateboard",
-   "skateboard"
+   "crate",
+   "picbook",
+   "dumbbell",
+   "pillow"
   ],
-  "rerolls": 24,
-  "best": 185
+  "rerolls": 18,
+  "best": 102
  },
  {
   "day": 100,
@@ -2283,21 +2283,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 87,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 66,
   "objects": [
+   "can",
    "skateboard",
    "amp",
+   "battery",
+   "rollingpin",
+   "boardgame",
    "dice",
-   "lunchbox",
-   "book",
-   "skateboard",
-   "dice",
-   "duck"
+   "shoebox"
   ],
-  "rerolls": 15,
-  "best": 93
+  "rerolls": 30,
+  "best": 100
  },
  {
   "day": 101,
@@ -2305,22 +2305,22 @@
   "weekday": "Thu",
   "theme": "Kids' room",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 120,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": false,
+  "botHeight": 95,
   "objects": [
+   "plates",
+   "thermos",
+   "picbook",
    "pillow",
-   "dice",
-   "amp",
-   "book",
-   "amp",
-   "lunchbox",
-   "toycar",
-   "skateboard"
+   "printer",
+   "keyboard",
+   "castle",
+   "book"
   ],
-  "rerolls": 16,
-  "best": 165
+  "rerolls": 30,
+  "best": 65
  },
  {
   "day": 102,
@@ -2329,21 +2329,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
-  "centerOk": false,
-  "botHeight": 81,
+  "clearRate": 33,
+  "centerOk": true,
+  "botHeight": 103,
   "objects": [
-   "dice",
-   "lunchbox",
+   "folders",
+   "mittens",
    "crate",
-   "brick",
-   "skateboard",
-   "lunchbox",
-   "pillow",
-   "pillow"
+   "plank",
+   "spike",
+   "blanket",
+   "butter",
+   "log"
   ],
-  "rerolls": 8,
-  "best": 101
+  "rerolls": 14,
+  "best": 135
  },
  {
   "day": 103,
@@ -2351,22 +2351,22 @@
   "weekday": "Sat",
   "theme": "Kids' room",
   "target": "Medium",
-  "measured": "Easy",
-  "clearRate": 58,
+  "measured": "Medium",
+  "clearRate": 38,
   "centerOk": true,
-  "botHeight": 68,
+  "botHeight": 121,
   "objects": [
-   "lunchbox",
+   "stove",
+   "pizzabox",
+   "block",
+   "cinder",
+   "surfboard",
+   "can",
    "toycar",
-   "amp",
-   "amp",
-   "crate",
-   "lunchbox",
-   "skateboard",
-   "toycar"
+   "lego"
   ],
-  "rerolls": 30,
-  "best": 117
+  "rerolls": 2,
+  "best": 160
  },
  {
   "day": 104,
@@ -2375,21 +2375,21 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
-  "centerOk": true,
-  "botHeight": 71,
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 78,
   "objects": [
-   "pillow",
-   "dice",
-   "toycar",
+   "rollingpin",
+   "cereal",
+   "toychest",
    "lunchbox",
-   "skateboard",
-   "skateboard",
-   "amp",
-   "dice"
+   "brick",
+   "thermos",
+   "mug",
+   "lantern"
   ],
-  "rerolls": 19,
-  "best": 90
+  "rerolls": 14,
+  "best": 166
  },
  {
   "day": 105,
@@ -2398,21 +2398,21 @@
   "theme": "Spring cleaning",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
+  "clearRate": 50,
   "centerOk": true,
-  "botHeight": 71,
+  "botHeight": 81,
   "objects": [
-   "book",
+   "laptop",
+   "dice",
+   "gymbag",
+   "stapler",
    "log",
-   "crate",
-   "brick",
-   "brick",
-   "book",
-   "amp",
-   "beachball"
+   "boogie",
+   "spike",
+   "records"
   ],
-  "rerolls": 3,
-  "best": 109
+  "rerolls": 26,
+  "best": 88
  },
  {
   "day": 106,
@@ -2421,21 +2421,21 @@
   "theme": "Spring cleaning",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
+  "clearRate": 54,
   "centerOk": true,
-  "botHeight": 73,
+  "botHeight": 94,
   "objects": [
-   "laptop",
-   "surfboard",
-   "crate",
-   "dice",
-   "toaster",
-   "surfboard",
-   "paper",
-   "spike"
+   "lego",
+   "toolbox",
+   "toycar",
+   "plates",
+   "towel",
+   "shoebox",
+   "cinder",
+   "surfboard"
   ],
-  "rerolls": 6,
-  "best": 115
+  "rerolls": 15,
+  "best": 88
  },
  {
   "day": 107,
@@ -2444,21 +2444,21 @@
   "theme": "Spring cleaning",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 29,
   "centerOk": false,
-  "botHeight": 83,
+  "botHeight": 60,
   "objects": [
-   "mug",
-   "dice",
-   "toaster",
-   "can",
-   "book",
-   "book",
-   "laptop",
-   "log"
+   "candle",
+   "printer",
+   "skateboard",
+   "paintcan",
+   "stove",
+   "brick",
+   "dumbbell",
+   "boardgame"
   ],
-  "rerolls": 2,
-  "best": 177
+  "rerolls": 29,
+  "best": 107
  },
  {
   "day": 108,
@@ -2467,21 +2467,21 @@
   "theme": "Spring cleaning",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": false,
-  "botHeight": 89,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 46,
   "objects": [
-   "dice",
-   "crate",
-   "book",
+   "rollingpin",
+   "pillow",
+   "cookietin",
+   "flipflop",
+   "mittens",
+   "paper",
    "shoebox",
-   "toaster",
-   "tissue",
-   "candle",
-   "flipflop"
+   "butter"
   ],
-  "rerolls": 3,
-  "best": 145
+  "rerolls": 21,
+  "best": 68
  },
  {
   "day": 109,
@@ -2491,20 +2491,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 160,
+  "centerOk": true,
+  "botHeight": 59,
   "objects": [
-   "book",
-   "tissue",
-   "brick",
-   "surfboard",
-   "candle",
    "skateboard",
-   "bracket",
-   "cheese"
+   "picbook",
+   "sled",
+   "thermos",
+   "cooler",
+   "plates",
+   "boardgame",
+   "binder"
   ],
-  "rerolls": 5,
-  "best": 96
+  "rerolls": 9,
+  "best": 91
  },
  {
   "day": 110,
@@ -2512,22 +2512,22 @@
   "weekday": "Sat",
   "theme": "Spring cleaning",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 42,
-  "centerOk": false,
-  "botHeight": 123,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 78,
   "objects": [
-   "paper",
-   "amp",
-   "brick",
-   "dice",
-   "plank",
-   "shoebox",
-   "pillow",
-   "dumbbell"
+   "yogablock",
+   "boogie",
+   "toaster",
+   "can",
+   "blanket",
+   "mittens",
+   "candle",
+   "surfboard"
   ],
-  "rerolls": 16,
-  "best": 169
+  "rerolls": 30,
+  "best": 136
  },
  {
   "day": 111,
@@ -2535,22 +2535,22 @@
   "weekday": "Sun",
   "theme": "Spring cleaning",
   "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 13,
+  "measured": "Medium",
+  "clearRate": 46,
   "centerOk": true,
-  "botHeight": 119,
+  "botHeight": 44,
   "objects": [
-   "skateboard",
-   "candle",
-   "amp",
-   "cooler",
-   "crate",
-   "book",
-   "shoebox",
-   "shoebox"
+   "sled",
+   "flipflop",
+   "keyboard",
+   "tissue",
+   "castle",
+   "brick",
+   "pillow",
+   "folders"
   ],
-  "rerolls": 22,
-  "best": 140
+  "rerolls": 30,
+  "best": 109
  },
  {
   "day": 112,
@@ -2559,21 +2559,21 @@
   "theme": "Garage sale",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
+  "clearRate": 58,
   "centerOk": true,
-  "botHeight": 191,
+  "botHeight": 84,
   "objects": [
-   "brick",
-   "paintcan",
-   "brick",
-   "shoebox",
+   "rollingpin",
+   "records",
    "amp",
-   "shoebox",
+   "cinder",
    "crate",
-   "crate"
+   "paintcan",
+   "toolbox",
+   "plank"
   ],
-  "rerolls": 18,
-  "best": 196
+  "rerolls": 5,
+  "best": 190
  },
  {
   "day": 113,
@@ -2582,21 +2582,21 @@
   "theme": "Garage sale",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
+  "clearRate": 88,
   "centerOk": true,
-  "botHeight": 87,
+  "botHeight": 76,
   "objects": [
-   "crate",
-   "paintcan",
-   "crate",
-   "amp",
-   "brick",
-   "brick",
-   "amp",
-   "can"
+   "pizzabox",
+   "boogie",
+   "book",
+   "shoebox",
+   "stapler",
+   "castle",
+   "battery",
+   "mug"
   ],
-  "rerolls": 9,
-  "best": 182
+  "rerolls": 8,
+  "best": 88
  },
  {
   "day": 114,
@@ -2607,19 +2607,19 @@
   "measured": "Medium",
   "clearRate": 38,
   "centerOk": false,
-  "botHeight": 157,
+  "botHeight": 66,
   "objects": [
-   "amp",
-   "amp",
-   "brick",
-   "paintcan",
-   "paintcan",
-   "crate",
    "toycar",
-   "cone"
+   "amp",
+   "plank",
+   "paintcan",
+   "skateboard",
+   "records",
+   "toolbox",
+   "crate"
   ],
-  "rerolls": 30,
-  "best": 142
+  "rerolls": 4,
+  "best": 101
  },
  {
   "day": 115,
@@ -2630,19 +2630,19 @@
   "measured": "Medium",
   "clearRate": 25,
   "centerOk": false,
-  "botHeight": 71,
+  "botHeight": 123,
   "objects": [
-   "crate",
-   "plank",
-   "crate",
    "brick",
-   "paintcan",
-   "dumbbell",
-   "brick",
-   "toycar"
+   "flipflop",
+   "battery",
+   "log",
+   "cinder",
+   "book",
+   "shoebox",
+   "pillow"
   ],
   "rerolls": 1,
-  "best": 204
+  "best": 85
  },
  {
   "day": 116,
@@ -2651,21 +2651,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 29,
   "centerOk": true,
-  "botHeight": 106,
+  "botHeight": 57,
   "objects": [
-   "skateboard",
-   "crate",
-   "paintcan",
-   "brick",
-   "brick",
-   "paintcan",
-   "amp",
-   "cone"
+   "toycar",
+   "pizzabox",
+   "cookietin",
+   "boardgame",
+   "jug",
+   "paper",
+   "mug",
+   "can"
   ],
-  "rerolls": 13,
-  "best": 165
+  "rerolls": 10,
+  "best": 152
  },
  {
   "day": 117,
@@ -2674,21 +2674,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 166,
+  "botHeight": 52,
   "objects": [
-   "amp",
-   "paintcan",
-   "flipflop",
-   "amp",
-   "brick",
-   "brick",
-   "paintcan",
-   "bracket"
+   "dice",
+   "binder",
+   "rollingpin",
+   "block",
+   "folders",
+   "dumbbell",
+   "log",
+   "boogie"
   ],
-  "rerolls": 30,
-  "best": 170
+  "rerolls": 13,
+  "best": 89
  },
  {
   "day": 118,
@@ -2696,22 +2696,22 @@
   "weekday": "Sun",
   "theme": "Garage sale",
   "target": "Hard",
-  "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 118,
+  "measured": "Hard",
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 85,
   "objects": [
-   "toycar",
-   "crate",
-   "brick",
-   "shoebox",
    "can",
-   "crate",
-   "mug",
-   "plank"
+   "sled",
+   "cutboard",
+   "spike",
+   "yogablock",
+   "brick",
+   "picbook",
+   "pillow"
   ],
-  "rerolls": 40,
-  "best": 184
+  "rerolls": 4,
+  "best": 120
  },
  {
   "day": 119,
@@ -2722,19 +2722,19 @@
   "measured": "Easy",
   "clearRate": 71,
   "centerOk": true,
-  "botHeight": 70,
+  "botHeight": 82,
   "objects": [
-   "brick",
-   "shoebox",
-   "rollingpin",
-   "toaster",
-   "shoebox",
    "crate",
+   "plates",
+   "binder",
    "toaster",
-   "can"
+   "cereal",
+   "rollingpin",
+   "butter",
+   "cheese"
   ],
-  "rerolls": 12,
-  "best": 95
+  "rerolls": 25,
+  "best": 112
  },
  {
   "day": 120,
@@ -2743,21 +2743,21 @@
   "theme": "Kitchen week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 63,
+  "clearRate": 83,
   "centerOk": true,
-  "botHeight": 77,
+  "botHeight": 145,
   "objects": [
+   "cooler",
    "shoebox",
+   "pizzabox",
+   "mug",
+   "cutboard",
    "book",
-   "rollingpin",
-   "crate",
-   "rollingpin",
-   "toaster",
-   "toaster",
-   "egg"
+   "records",
+   "spike"
   ],
-  "rerolls": 16,
-  "best": 105
+  "rerolls": 1,
+  "best": 147
  },
  {
   "day": 121,
@@ -2765,22 +2765,22 @@
   "weekday": "Wed",
   "theme": "Kitchen week",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 29,
+  "measured": "Hard",
+  "clearRate": 17,
   "centerOk": false,
-  "botHeight": 69,
+  "botHeight": 123,
   "objects": [
-   "can",
-   "rollingpin",
+   "cereal",
+   "toaster",
+   "butter",
    "crate",
-   "brick",
-   "toaster",
-   "rollingpin",
-   "toaster",
-   "book"
+   "castle",
+   "candle",
+   "cheese",
+   "plates"
   ],
-  "rerolls": 21,
-  "best": 108
+  "rerolls": 30,
+  "best": 128
  },
  {
   "day": 122,
@@ -2789,21 +2789,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 70,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 100,
   "objects": [
-   "book",
-   "rollingpin",
-   "can",
-   "toaster",
+   "sled",
+   "stapler",
    "shoebox",
-   "can",
-   "brick",
-   "toaster"
+   "dumbbell",
+   "book",
+   "toycar",
+   "cooler",
+   "brick"
   ],
-  "rerolls": 13,
-  "best": 134
+  "rerolls": 4,
+  "best": 89
  },
  {
   "day": 123,
@@ -2812,21 +2812,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 57,
+  "botHeight": 62,
   "objects": [
-   "book",
+   "lego",
+   "laptop",
+   "pizzabox",
+   "boardgame",
+   "can",
+   "gymbag",
    "mug",
-   "book",
-   "brick",
-   "rollingpin",
-   "toaster",
-   "toaster",
-   "watermelon"
+   "castle"
   ],
-  "rerolls": 19,
-  "best": 150
+  "rerolls": 7,
+  "best": 89
  },
  {
   "day": 124,
@@ -2834,22 +2834,22 @@
   "weekday": "Sat",
   "theme": "Kitchen week",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
+  "measured": "Easy",
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 84,
+  "botHeight": 50,
   "objects": [
-   "toaster",
-   "toaster",
+   "sweater",
+   "toolbox",
+   "cookietin",
+   "picnic",
+   "towel",
+   "skateboard",
    "rollingpin",
-   "brick",
-   "mug",
-   "shoebox",
-   "crate",
-   "mug"
+   "thermos"
   ],
-  "rerolls": 3,
-  "best": 85
+  "rerolls": 30,
+  "best": 93
  },
  {
   "day": 125,
@@ -2858,20 +2858,20 @@
   "theme": "Kitchen week",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
+  "clearRate": 21,
   "centerOk": false,
-  "botHeight": 81,
+  "botHeight": 76,
   "objects": [
+   "cutboard",
    "can",
-   "mug",
-   "toaster",
-   "book",
-   "crate",
-   "toaster",
-   "can",
-   "cheese"
+   "candle",
+   "brick",
+   "picbook",
+   "log",
+   "yogablock",
+   "surfboard"
   ],
-  "rerolls": 2,
+  "rerolls": 19,
   "best": 179
  },
  {
@@ -2881,21 +2881,21 @@
   "theme": "Back to the office",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 67,
+  "clearRate": 88,
   "centerOk": true,
-  "botHeight": 58,
+  "botHeight": 171,
   "objects": [
-   "book",
-   "mug",
-   "crate",
-   "laptop",
+   "lunchbox",
    "tissue",
-   "shoebox",
-   "book",
-   "brick"
+   "dumbbell",
+   "plank",
+   "folders",
+   "keyboard",
+   "stapler",
+   "laptop"
   ],
-  "rerolls": 2,
-  "best": 93
+  "rerolls": 1,
+  "best": 171
  },
  {
   "day": 127,
@@ -2903,22 +2903,22 @@
   "weekday": "Tue",
   "theme": "Back to the office",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 54,
+  "measured": "Medium",
+  "clearRate": 38,
   "centerOk": true,
-  "botHeight": 111,
+  "botHeight": 115,
   "objects": [
-   "tissue",
-   "tissue",
+   "paper",
+   "mug",
+   "binder",
+   "printer",
+   "shoebox",
+   "crate",
    "book",
-   "laptop",
-   "mug",
-   "mug",
-   "laptop",
-   "book"
+   "sled"
   ],
-  "rerolls": 18,
-  "best": 125
+  "rerolls": 30,
+  "best": 99
  },
  {
   "day": 128,
@@ -2927,21 +2927,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 42,
   "centerOk": true,
-  "botHeight": 115,
+  "botHeight": 54,
   "objects": [
-   "book",
-   "mug",
-   "mug",
-   "tissue",
-   "book",
+   "keyboard",
+   "sweater",
+   "log",
    "lunchbox",
-   "laptop",
-   "laptop"
+   "candle",
+   "folders",
+   "flipflop",
+   "tissue"
   ],
-  "rerolls": 4,
-  "best": 215
+  "rerolls": 3,
+  "best": 80
  },
  {
   "day": 129,
@@ -2950,21 +2950,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 81,
+  "botHeight": 114,
   "objects": [
-   "brick",
-   "book",
-   "mug",
+   "stapler",
+   "lantern",
+   "binder",
+   "printer",
+   "plank",
    "paper",
-   "mug",
-   "tissue",
-   "laptop",
-   "book"
+   "book",
+   "surfboard"
   ],
-  "rerolls": 4,
-  "best": 170
+  "rerolls": 8,
+  "best": 160
  },
  {
   "day": 130,
@@ -2972,22 +2972,22 @@
   "weekday": "Fri",
   "theme": "Back to the office",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": false,
-  "botHeight": 93,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 78,
   "objects": [
+   "cooler",
+   "castle",
+   "mug",
    "crate",
-   "book",
-   "lunchbox",
-   "bracket",
-   "mug",
+   "laptop",
+   "can",
    "brick",
-   "mug",
-   "paper"
+   "shoebox"
   ],
-  "rerolls": 7,
-  "best": 102
+  "rerolls": 30,
+  "best": 119
  },
  {
   "day": 131,
@@ -2996,21 +2996,21 @@
   "theme": "Back to the office",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 25,
+  "clearRate": 38,
   "centerOk": false,
-  "botHeight": 56,
+  "botHeight": 47,
   "objects": [
-   "mug",
-   "paper",
-   "laptop",
-   "lunchbox",
-   "mug",
-   "lamp",
-   "laptop",
-   "shoebox"
+   "pizzabox",
+   "cutboard",
+   "lego",
+   "paintcan",
+   "sled",
+   "blanket",
+   "thermos",
+   "toycar"
   ],
-  "rerolls": 1,
-  "best": 118
+  "rerolls": 8,
+  "best": 111
  },
  {
   "day": 132,
@@ -3020,20 +3020,20 @@
   "target": "Hard",
   "measured": "Hard",
   "clearRate": 17,
-  "centerOk": false,
-  "botHeight": 75,
+  "centerOk": true,
+  "botHeight": 163,
   "objects": [
-   "mug",
-   "mug",
-   "lunchbox",
-   "paper",
-   "crate",
+   "stove",
+   "kettlebell",
+   "castle",
    "brick",
-   "lunchbox",
-   "tissue"
+   "gymbag",
+   "flipflop",
+   "cookietin",
+   "skateboard"
   ],
-  "rerolls": 5,
-  "best": 109
+  "rerolls": 4,
+  "best": 139
  },
  {
   "day": 133,
@@ -3041,22 +3041,22 @@
   "weekday": "Mon",
   "theme": "Training week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 63,
+  "measured": "Medium",
+  "clearRate": 33,
   "centerOk": true,
-  "botHeight": 179,
+  "botHeight": 100,
   "objects": [
-   "shoebox",
-   "dumbbell",
-   "shoebox",
-   "book",
-   "book",
-   "brick",
-   "crate",
-   "skateboard"
+   "lego",
+   "keyboard",
+   "yogablock",
+   "jug",
+   "gift",
+   "picnic",
+   "spike",
+   "dumbbell"
   ],
-  "rerolls": 2,
-  "best": 97
+  "rerolls": 30,
+  "best": 85
  },
  {
   "day": 134,
@@ -3064,21 +3064,21 @@
   "weekday": "Tue",
   "theme": "Training week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 67,
+  "measured": "Hard",
+  "clearRate": 17,
   "centerOk": true,
   "botHeight": 50,
   "objects": [
-   "shoebox",
+   "tissue",
    "skateboard",
    "shoebox",
-   "skateboard",
+   "book",
+   "laptop",
    "crate",
-   "spike",
-   "brick",
-   "brick"
+   "kettlebell",
+   "gymbag"
   ],
-  "rerolls": 2,
+  "rerolls": 60,
   "best": 91
  },
  {
@@ -3088,21 +3088,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": false,
-  "botHeight": 150,
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 82,
   "objects": [
-   "book",
+   "log",
+   "yogablock",
+   "records",
+   "pizzabox",
    "dumbbell",
-   "shoebox",
-   "shoebox",
-   "football",
-   "book",
-   "dumbbell",
+   "jug",
+   "picbook",
    "spike"
   ],
-  "rerolls": 20,
-  "best": 124
+  "rerolls": 3,
+  "best": 138
  },
  {
   "day": 136,
@@ -3111,21 +3111,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": false,
-  "botHeight": 60,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 47,
   "objects": [
-   "shoebox",
-   "dumbbell",
+   "mug",
+   "sled",
+   "tissue",
+   "folders",
+   "gift",
+   "toycar",
    "book",
-   "dumbbell",
-   "shoebox",
-   "spike",
-   "football",
-   "brick"
+   "block"
   ],
-  "rerolls": 6,
-  "best": 87
+  "rerolls": 1,
+  "best": 90
  },
  {
   "day": 137,
@@ -3134,21 +3134,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 38,
   "centerOk": false,
-  "botHeight": 152,
+  "botHeight": 78,
   "objects": [
-   "skateboard",
-   "dumbbell",
-   "book",
-   "shoebox",
+   "flipflop",
+   "stapler",
+   "plates",
+   "crate",
+   "rollingpin",
    "shoebox",
    "brick",
-   "spike",
-   "crate"
+   "can"
   ],
-  "rerolls": 1,
-  "best": 172
+  "rerolls": 12,
+  "best": 89
  },
  {
   "day": 138,
@@ -3157,21 +3157,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
-  "centerOk": false,
-  "botHeight": 51,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 149,
   "objects": [
-   "skateboard",
-   "brick",
-   "crate",
-   "shoebox",
-   "shoebox",
-   "football",
-   "skateboard",
-   "brick"
+   "picnic",
+   "castle",
+   "tissue",
+   "toolbox",
+   "lego",
+   "cutboard",
+   "lantern",
+   "mug"
   ],
-  "rerolls": 30,
-  "best": 94
+  "rerolls": 20,
+  "best": 117
  },
  {
   "day": 139,
@@ -3179,22 +3179,22 @@
   "weekday": "Sun",
   "theme": "Training week",
   "target": "Hard",
-  "measured": "Hard",
-  "clearRate": 13,
-  "centerOk": false,
-  "botHeight": 102,
+  "measured": "Medium",
+  "clearRate": 42,
+  "centerOk": true,
+  "botHeight": 110,
   "objects": [
-   "crate",
-   "dumbbell",
-   "spike",
-   "shoebox",
-   "shoebox",
-   "book",
-   "football",
-   "dumbbell"
+   "skateboard",
+   "cheese",
+   "brick",
+   "butter",
+   "kettlebell",
+   "surfboard",
+   "gymbag",
+   "towel"
   ],
   "rerolls": 30,
-  "best": 104
+  "best": 63
  },
  {
   "day": 140,
@@ -3205,19 +3205,19 @@
   "measured": "Easy",
   "clearRate": 67,
   "centerOk": true,
-  "botHeight": 162,
+  "botHeight": 153,
   "objects": [
-   "book",
-   "amp",
-   "shoebox",
+   "boardgame",
+   "lego",
+   "toychest",
+   "block",
    "lunchbox",
-   "crate",
    "toycar",
-   "lunchbox",
-   "duck"
+   "pillow",
+   "dice"
   ],
-  "rerolls": 11,
-  "best": 119
+  "rerolls": 25,
+  "best": 98
  },
  {
   "day": 141,
@@ -3226,21 +3226,21 @@
   "theme": "Kids' room",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
+  "clearRate": 50,
   "centerOk": true,
-  "botHeight": 108,
+  "botHeight": 96,
   "objects": [
-   "skateboard",
+   "picbook",
    "shoebox",
-   "lunchbox",
+   "skateboard",
+   "crate",
+   "pizzabox",
    "amp",
-   "amp",
-   "pillow",
-   "dice",
-   "skateboard"
+   "lantern",
+   "book"
   ],
-  "rerolls": 15,
-  "best": 113
+  "rerolls": 20,
+  "best": 81
  },
  {
   "day": 142,
@@ -3249,21 +3249,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
-  "centerOk": false,
-  "botHeight": 72,
+  "clearRate": 46,
+  "centerOk": true,
+  "botHeight": 80,
   "objects": [
-   "crate",
-   "pillow",
+   "flipflop",
    "dice",
-   "crate",
+   "log",
+   "toychest",
+   "butter",
    "pillow",
-   "skateboard",
-   "book",
-   "lunchbox"
+   "lunchbox",
+   "boardgame"
   ],
-  "rerolls": 4,
-  "best": 104
+  "rerolls": 1,
+  "best": 105
  },
  {
   "day": 143,
@@ -3272,21 +3272,21 @@
   "theme": "Kids' room",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 38,
   "centerOk": false,
-  "botHeight": 82,
+  "botHeight": 109,
   "objects": [
-   "lunchbox",
-   "crate",
-   "lunchbox",
-   "skateboard",
-   "dice",
-   "skateboard",
-   "plank",
-   "teddy"
+   "amp",
+   "surfboard",
+   "mug",
+   "book",
+   "toycar",
+   "picbook",
+   "block",
+   "plates"
   ],
-  "rerolls": 44,
-  "best": 96
+  "rerolls": 3,
+  "best": 106
  },
  {
   "day": 144,
@@ -3294,22 +3294,22 @@
   "weekday": "Fri",
   "theme": "Kids' room",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 42,
+  "measured": "Easy",
+  "clearRate": 58,
   "centerOk": true,
-  "botHeight": 125,
+  "botHeight": 145,
   "objects": [
-   "skateboard",
-   "lunchbox",
-   "dice",
+   "shoebox",
    "brick",
-   "skateboard",
-   "brick",
-   "toycar",
-   "dice"
+   "crate",
+   "can",
+   "castle",
+   "blanket",
+   "cheese",
+   "cutboard"
   ],
-  "rerolls": 7,
-  "best": 80
+  "rerolls": 30,
+  "best": 156
  },
  {
   "day": 145,
@@ -3317,22 +3317,22 @@
   "weekday": "Sat",
   "theme": "Kids' room",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 29,
+  "measured": "Easy",
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 132,
+  "botHeight": 96,
   "objects": [
-   "dice",
-   "dice",
-   "amp",
-   "amp",
-   "lunchbox",
-   "pillow",
-   "skateboard",
-   "skateboard"
+   "towel",
+   "lego",
+   "boogie",
+   "log",
+   "records",
+   "spike",
+   "flipflop",
+   "stapler"
   ],
-  "rerolls": 15,
-  "best": 102
+  "rerolls": 30,
+  "best": 95
  },
  {
   "day": 146,
@@ -3341,21 +3341,21 @@
   "theme": "Kids' room",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
+  "clearRate": 21,
   "centerOk": true,
-  "botHeight": 54,
+  "botHeight": 64,
   "objects": [
+   "candle",
+   "lantern",
    "skateboard",
-   "lunchbox",
-   "dice",
-   "toycar",
-   "amp",
-   "toycar",
-   "lunchbox",
-   "duck"
+   "can",
+   "gift",
+   "brick",
+   "laptop",
+   "stove"
   ],
-  "rerolls": 30,
-  "best": 66
+  "rerolls": 18,
+  "best": 101
  },
  {
   "day": 147,
@@ -3364,21 +3364,21 @@
   "theme": "Garage sale",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 75,
-  "centerOk": false,
-  "botHeight": 84,
+  "clearRate": 88,
+  "centerOk": true,
+  "botHeight": 106,
   "objects": [
    "rollingpin",
+   "toolbox",
    "paintcan",
-   "book",
-   "brick",
    "plank",
-   "book",
-   "brick",
-   "shoebox"
+   "battery",
+   "cinder",
+   "cookietin",
+   "records"
   ],
-  "rerolls": 11,
-  "best": 82
+  "rerolls": 4,
+  "best": 189
  },
  {
   "day": 148,
@@ -3387,21 +3387,21 @@
   "theme": "Garage sale",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 88,
+  "clearRate": 75,
   "centerOk": true,
-  "botHeight": 72,
+  "botHeight": 182,
   "objects": [
+   "shoebox",
+   "amp",
+   "towel",
    "crate",
-   "paintcan",
-   "paintcan",
-   "crate",
-   "brick",
-   "skateboard",
-   "plank",
-   "brick"
+   "dumbbell",
+   "book",
+   "cutboard",
+   "spike"
   ],
-  "rerolls": 4,
-  "best": 110
+  "rerolls": 24,
+  "best": 134
  },
  {
   "day": 149,
@@ -3411,20 +3411,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": true,
-  "botHeight": 100,
+  "centerOk": false,
+  "botHeight": 142,
   "objects": [
-   "surfboard",
-   "paintcan",
+   "cinder",
+   "flipflop",
+   "battery",
+   "cooler",
+   "toolbox",
    "plank",
-   "book",
-   "paintcan",
-   "crate",
-   "amp",
-   "amp"
+   "mug",
+   "paintcan"
   ],
-  "rerolls": 7,
-  "best": 117
+  "rerolls": 4,
+  "best": 171
  },
  {
   "day": 150,
@@ -3432,22 +3432,22 @@
   "weekday": "Thu",
   "theme": "Garage sale",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": true,
-  "botHeight": 105,
+  "measured": "Hard",
+  "clearRate": 21,
+  "centerOk": false,
+  "botHeight": 96,
   "objects": [
-   "plank",
-   "surfboard",
-   "paintcan",
-   "cone",
-   "crate",
+   "rollingpin",
+   "book",
+   "candle",
    "amp",
-   "brick",
-   "crate"
+   "lunchbox",
+   "toaster",
+   "plates",
+   "lantern"
   ],
   "rerolls": 30,
-  "best": 123
+  "best": 146
  },
  {
   "day": 151,
@@ -3457,20 +3457,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 38,
-  "centerOk": false,
-  "botHeight": 98,
+  "centerOk": true,
+  "botHeight": 160,
   "objects": [
-   "crate",
-   "paintcan",
-   "crate",
-   "paintcan",
    "skateboard",
    "brick",
-   "amp",
-   "brick"
+   "cereal",
+   "mug",
+   "crate",
+   "shoebox",
+   "thermos",
+   "pizzabox"
   ],
-  "rerolls": 30,
-  "best": 126
+  "rerolls": 13,
+  "best": 181
  },
  {
   "day": 152,
@@ -3479,21 +3479,21 @@
   "theme": "Garage sale",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 29,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 95,
+  "botHeight": 89,
   "objects": [
-   "paintcan",
-   "crate",
-   "crate",
-   "paintcan",
-   "surfboard",
-   "plank",
-   "lantern",
-   "brick"
+   "gymbag",
+   "boogie",
+   "cooler",
+   "kettlebell",
+   "paper",
+   "records",
+   "flipflop",
+   "dumbbell"
   ],
-  "rerolls": 4,
-  "best": 119
+  "rerolls": 10,
+  "best": 53
  },
  {
   "day": 153,
@@ -3502,21 +3502,21 @@
   "theme": "Garage sale",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 17,
+  "clearRate": 13,
   "centerOk": false,
-  "botHeight": 63,
+  "botHeight": 75,
   "objects": [
-   "cheese",
-   "dumbbell",
-   "paintcan",
-   "crate",
-   "paintcan",
+   "lunchbox",
+   "can",
+   "laptop",
+   "toycar",
    "brick",
-   "plank",
-   "flipflop"
+   "yogablock",
+   "sled",
+   "castle"
   ],
-  "rerolls": 23,
-  "best": 111
+  "rerolls": 4,
+  "best": 101
  },
  {
   "day": 154,
@@ -3525,21 +3525,21 @@
   "theme": "Summer dreaming",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 71,
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 165,
+  "botHeight": 111,
   "objects": [
-   "surfboard",
-   "crate",
-   "brick",
-   "surfboard",
-   "cooler",
-   "cooler",
-   "brick",
-   "shoebox"
+   "plank",
+   "boogie",
+   "boardgame",
+   "log",
+   "stove",
+   "blanket",
+   "picnic",
+   "towel"
   ],
-  "rerolls": 8,
-  "best": 117
+  "rerolls": 5,
+  "best": 72
  },
  {
   "day": 155,
@@ -3548,21 +3548,21 @@
   "theme": "Summer dreaming",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 100,
+  "clearRate": 92,
   "centerOk": true,
-  "botHeight": 186,
+  "botHeight": 157,
   "objects": [
-   "cooler",
-   "brick",
-   "cooler",
-   "brick",
+   "castle",
+   "crate",
+   "shoebox",
+   "pizzabox",
+   "amp",
    "book",
-   "bucket",
-   "flipflop",
-   "bucket"
+   "stapler",
+   "thermos"
   ],
-  "rerolls": 5,
-  "best": 185
+  "rerolls": 4,
+  "best": 183
  },
  {
   "day": 156,
@@ -3570,22 +3570,22 @@
   "weekday": "Wed",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 29,
+  "measured": "Easy",
+  "clearRate": 96,
   "centerOk": true,
-  "botHeight": 92,
+  "botHeight": 90,
   "objects": [
+   "blanket",
    "cooler",
-   "cooler",
-   "surfboard",
-   "candle",
-   "brick",
-   "book",
-   "flipflop",
-   "pan"
+   "towel",
+   "stove",
+   "log",
+   "picnic",
+   "plank",
+   "surfboard"
   ],
-  "rerolls": 11,
-  "best": 120
+  "rerolls": 30,
+  "best": 227
  },
  {
   "day": 157,
@@ -3595,19 +3595,19 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 116,
+  "centerOk": true,
+  "botHeight": 65,
   "objects": [
    "flipflop",
-   "shoebox",
-   "surfboard",
-   "crate",
-   "log",
-   "cooler",
-   "cooler",
-   "brick"
+   "keyboard",
+   "boardgame",
+   "book",
+   "printer",
+   "candle",
+   "lantern",
+   "lego"
   ],
-  "rerolls": 20,
+  "rerolls": 22,
   "best": 126
  },
  {
@@ -3616,22 +3616,22 @@
   "weekday": "Fri",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 25,
+  "measured": "Hard",
+  "clearRate": 17,
   "centerOk": true,
-  "botHeight": 110,
+  "botHeight": 160,
   "objects": [
-   "candle",
+   "thermos",
+   "shoebox",
    "crate",
-   "cooler",
-   "bucket",
-   "flipflop",
-   "cooler",
-   "bucket",
-   "pan"
+   "brick",
+   "surfboard",
+   "tissue",
+   "skateboard",
+   "dice"
   ],
-  "rerolls": 34,
-  "best": 146
+  "rerolls": 30,
+  "best": 103
  },
  {
   "day": 159,
@@ -3639,22 +3639,22 @@
   "weekday": "Sat",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Easy",
-  "clearRate": 50,
-  "centerOk": true,
-  "botHeight": 171,
+  "measured": "Medium",
+  "clearRate": 33,
+  "centerOk": false,
+  "botHeight": 103,
   "objects": [
    "cooler",
-   "shoebox",
-   "cooler",
-   "brick",
-   "crate",
-   "log",
+   "pillow",
+   "records",
+   "pizzabox",
+   "flipflop",
    "candle",
-   "candle"
+   "toolbox",
+   "boogie"
   ],
-  "rerolls": 30,
-  "best": 171
+  "rerolls": 18,
+  "best": 87
  },
  {
   "day": 160,
@@ -3663,21 +3663,21 @@
   "theme": "Summer dreaming",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 21,
+  "clearRate": 13,
   "centerOk": true,
-  "botHeight": 68,
+  "botHeight": 107,
   "objects": [
-   "candle",
-   "surfboard",
-   "shoebox",
-   "shoebox",
-   "flipflop",
-   "cooler",
-   "cooler",
-   "beachball"
+   "brick",
+   "castle",
+   "printer",
+   "laptop",
+   "thermos",
+   "spike",
+   "dumbbell",
+   "cutboard"
   ],
-  "rerolls": 23,
-  "best": 106
+  "rerolls": 20,
+  "best": 116
  },
  {
   "day": 161,
@@ -3686,21 +3686,21 @@
   "theme": "Kitchen week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
+  "clearRate": 67,
   "centerOk": true,
-  "botHeight": 99,
+  "botHeight": 68,
   "objects": [
-   "mug",
-   "brick",
+   "towel",
+   "cereal",
+   "rollingpin",
+   "pizzabox",
+   "can",
+   "butter",
    "toaster",
-   "book",
-   "crate",
-   "brick",
-   "toaster",
-   "mug"
+   "plates"
   ],
-  "rerolls": 5,
-  "best": 192
+  "rerolls": 3,
+  "best": 80
  },
  {
   "day": 162,
@@ -3708,22 +3708,22 @@
   "weekday": "Tue",
   "theme": "Kitchen week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 67,
-  "centerOk": true,
-  "botHeight": 125,
+  "measured": "Medium",
+  "clearRate": 42,
+  "centerOk": false,
+  "botHeight": 173,
   "objects": [
+   "lego",
+   "shoebox",
    "crate",
-   "toaster",
-   "toaster",
+   "jug",
    "book",
-   "can",
-   "rollingpin",
-   "rollingpin",
-   "brick"
+   "mug",
+   "cheese",
+   "cutboard"
   ],
-  "rerolls": 5,
-  "best": 102
+  "rerolls": 30,
+  "best": 174
  },
  {
   "day": 163,
@@ -3732,21 +3732,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": false,
-  "botHeight": 147,
+  "clearRate": 38,
+  "centerOk": true,
+  "botHeight": 84,
   "objects": [
-   "book",
+   "butter",
    "toaster",
-   "plank",
-   "toaster",
+   "keyboard",
    "can",
-   "brick",
-   "can",
-   "brick"
+   "cereal",
+   "rollingpin",
+   "plates",
+   "skateboard"
   ],
-  "rerolls": 2,
-  "best": 170
+  "rerolls": 1,
+  "best": 86
  },
  {
   "day": 164,
@@ -3757,19 +3757,19 @@
   "measured": "Medium",
   "clearRate": 29,
   "centerOk": false,
-  "botHeight": 88,
+  "botHeight": 53,
   "objects": [
-   "shoebox",
    "mug",
-   "toaster",
-   "brick",
-   "crate",
-   "toaster",
-   "mug",
-   "cheese"
+   "cheese",
+   "laptop",
+   "folders",
+   "log",
+   "book",
+   "printer",
+   "stapler"
   ],
-  "rerolls": 14,
-  "best": 186
+  "rerolls": 8,
+  "best": 127
  },
  {
   "day": 165,
@@ -3778,21 +3778,21 @@
   "theme": "Kitchen week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 25,
   "centerOk": false,
-  "botHeight": 99,
+  "botHeight": 136,
   "objects": [
-   "toaster",
-   "rollingpin",
-   "rollingpin",
-   "brick",
+   "skateboard",
+   "gymbag",
    "crate",
-   "cheese",
+   "lantern",
+   "sled",
    "brick",
-   "toaster"
+   "shoebox",
+   "lego"
   ],
-  "rerolls": 14,
-  "best": 97
+  "rerolls": 26,
+  "best": 96
  },
  {
   "day": 166,
@@ -3803,19 +3803,19 @@
   "measured": "Medium",
   "clearRate": 25,
   "centerOk": false,
-  "botHeight": 68,
+  "botHeight": 104,
   "objects": [
-   "rollingpin",
-   "can",
-   "toaster",
-   "mug",
-   "shoebox",
-   "book",
-   "toaster",
-   "book"
+   "toycar",
+   "folders",
+   "pizzabox",
+   "flipflop",
+   "keyboard",
+   "pillow",
+   "toolbox",
+   "picnic"
   ],
-  "rerolls": 23,
-  "best": 152
+  "rerolls": 17,
+  "best": 63
  },
  {
   "day": 167,
@@ -3826,19 +3826,19 @@
   "measured": "Hard",
   "clearRate": 21,
   "centerOk": true,
-  "botHeight": 71,
+  "botHeight": 75,
   "objects": [
-   "can",
-   "toaster",
-   "rollingpin",
-   "toaster",
-   "mug",
-   "rollingpin",
-   "crate",
-   "book"
+   "cutboard",
+   "brick",
+   "gift",
+   "surfboard",
+   "candle",
+   "log",
+   "spike",
+   "boardgame"
   ],
-  "rerolls": 8,
-  "best": 111
+  "rerolls": 6,
+  "best": 89
  },
  {
   "day": 168,
@@ -3846,22 +3846,22 @@
   "weekday": "Mon",
   "theme": "Training week",
   "target": "Easy",
-  "measured": "Easy",
-  "clearRate": 92,
-  "centerOk": true,
-  "botHeight": 87,
+  "measured": "Hard",
+  "clearRate": 21,
+  "centerOk": false,
+  "botHeight": 69,
   "objects": [
-   "book",
-   "skateboard",
-   "shoebox",
-   "crate",
-   "crate",
-   "book",
-   "shoebox",
-   "spike"
+   "stapler",
+   "jug",
+   "dumbbell",
+   "kettlebell",
+   "toychest",
+   "yogablock",
+   "gymbag",
+   "pizzabox"
   ],
-  "rerolls": 6,
-  "best": 99
+  "rerolls": 60,
+  "best": 143
  },
  {
   "day": 169,
@@ -3870,21 +3870,21 @@
   "theme": "Training week",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 50,
-  "centerOk": false,
-  "botHeight": 76,
+  "clearRate": 71,
+  "centerOk": true,
+  "botHeight": 183,
   "objects": [
-   "shoebox",
-   "spike",
-   "skateboard",
-   "spike",
+   "towel",
+   "crate",
    "book",
-   "brick",
+   "mug",
+   "boardgame",
    "shoebox",
-   "book"
+   "plates",
+   "spike"
   ],
-  "rerolls": 7,
-  "best": 80
+  "rerolls": 21,
+  "best": 92
  },
  {
   "day": 170,
@@ -3892,22 +3892,22 @@
   "weekday": "Wed",
   "theme": "Training week",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 42,
+  "measured": "Hard",
+  "clearRate": 17,
   "centerOk": true,
-  "botHeight": 37,
+  "botHeight": 167,
   "objects": [
-   "shoebox",
-   "plank",
-   "shoebox",
-   "skateboard",
-   "football",
-   "spike",
-   "book",
-   "brick"
+   "yogablock",
+   "cinder",
+   "jug",
+   "toolbox",
+   "kettlebell",
+   "dumbbell",
+   "stove",
+   "skateboard"
   ],
-  "rerolls": 2,
-  "best": 134
+  "rerolls": 30,
+  "best": 137
  },
  {
   "day": 171,
@@ -3917,20 +3917,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 25,
-  "centerOk": false,
-  "botHeight": 94,
+  "centerOk": true,
+  "botHeight": 104,
   "objects": [
-   "football",
-   "spike",
-   "shoebox",
-   "brick",
+   "toaster",
+   "rollingpin",
+   "lunchbox",
+   "toycar",
+   "paintcan",
    "book",
-   "shoebox",
-   "spike",
-   "book"
+   "picbook",
+   "castle"
   ],
-  "rerolls": 8,
-  "best": 81
+  "rerolls": 14,
+  "best": 119
  },
  {
   "day": 172,
@@ -3939,21 +3939,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
+  "clearRate": 42,
   "centerOk": true,
-  "botHeight": 142,
+  "botHeight": 114,
   "objects": [
+   "crate",
+   "gymbag",
+   "plates",
+   "brick",
    "shoebox",
-   "crate",
-   "crate",
-   "skateboard",
-   "dumbbell",
-   "dumbbell",
-   "basketball",
-   "spike"
+   "mug",
+   "thermos",
+   "skateboard"
   ],
-  "rerolls": 13,
-  "best": 105
+  "rerolls": 22,
+  "best": 120
  },
  {
   "day": 173,
@@ -3962,21 +3962,21 @@
   "theme": "Training week",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 33,
-  "centerOk": true,
-  "botHeight": 120,
+  "clearRate": 29,
+  "centerOk": false,
+  "botHeight": 112,
   "objects": [
-   "dumbbell",
-   "brick",
-   "crate",
-   "shoebox",
-   "plank",
-   "dumbbell",
-   "shoebox",
-   "crate"
+   "battery",
+   "lantern",
+   "keyboard",
+   "pizzabox",
+   "flipflop",
+   "paper",
+   "candle",
+   "stapler"
   ],
-  "rerolls": 2,
-  "best": 107
+  "rerolls": 7,
+  "best": 112
  },
  {
   "day": 174,
@@ -3987,19 +3987,19 @@
   "measured": "Hard",
   "clearRate": 17,
   "centerOk": false,
-  "botHeight": 98,
+  "botHeight": 85,
   "objects": [
-   "spike",
+   "surfboard",
+   "printer",
    "brick",
-   "shoebox",
-   "dumbbell",
-   "shoebox",
-   "skateboard",
-   "dumbbell",
-   "book"
+   "cooler",
+   "spike",
+   "toolbox",
+   "castle",
+   "plank"
   ],
-  "rerolls": 21,
-  "best": 153
+  "rerolls": 10,
+  "best": 107
  },
  {
   "day": 175,
@@ -4008,21 +4008,21 @@
   "theme": "Summer dreaming",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 88,
+  "clearRate": 92,
   "centerOk": true,
-  "botHeight": 73,
+  "botHeight": 47,
   "objects": [
-   "shoebox",
-   "shoebox",
-   "crate",
-   "book",
-   "plank",
-   "cooler",
+   "blanket",
+   "picnic",
+   "stove",
+   "towel",
    "flipflop",
-   "cooler"
+   "boogie",
+   "boardgame",
+   "thermos"
   ],
   "rerolls": 5,
-  "best": 103
+  "best": 84
  },
  {
   "day": 176,
@@ -4031,21 +4031,21 @@
   "theme": "Summer dreaming",
   "target": "Easy",
   "measured": "Easy",
-  "clearRate": 83,
+  "clearRate": 71,
   "centerOk": true,
-  "botHeight": 197,
+  "botHeight": 52,
   "objects": [
-   "book",
    "shoebox",
-   "shoebox",
-   "cooler",
+   "cutboard",
+   "crate",
+   "plank",
    "book",
-   "cooler",
-   "flipflop",
-   "candle"
+   "stapler",
+   "surfboard",
+   "cooler"
   ],
-  "rerolls": 16,
-  "best": 202
+  "rerolls": 11,
+  "best": 83
  },
  {
   "day": 177,
@@ -4054,21 +4054,21 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 46,
+  "clearRate": 25,
   "centerOk": true,
-  "botHeight": 137,
+  "botHeight": 109,
   "objects": [
-   "cooler",
-   "flipflop",
-   "shoebox",
-   "crate",
+   "lantern",
    "log",
-   "cooler",
-   "flipflop",
-   "crate"
+   "picnic",
+   "boogie",
+   "boardgame",
+   "stove",
+   "candle",
+   "towel"
   ],
-  "rerolls": 16,
-  "best": 144
+  "rerolls": 12,
+  "best": 97
  },
  {
   "day": 178,
@@ -4077,21 +4077,21 @@
   "theme": "Summer dreaming",
   "target": "Medium",
   "measured": "Medium",
-  "clearRate": 42,
+  "clearRate": 29,
   "centerOk": true,
-  "botHeight": 133,
+  "botHeight": 122,
   "objects": [
-   "flipflop",
-   "cooler",
-   "bucket",
-   "cooler",
-   "shoebox",
-   "flipflop",
-   "crate",
-   "beachball"
+   "blanket",
+   "cheese",
+   "book",
+   "cinder",
+   "castle",
+   "laptop",
+   "gift",
+   "skateboard"
   ],
-  "rerolls": 39,
-  "best": 149
+  "rerolls": 24,
+  "best": 143
  },
  {
   "day": 179,
@@ -4099,22 +4099,22 @@
   "weekday": "Fri",
   "theme": "Summer dreaming",
   "target": "Medium",
-  "measured": "Medium",
-  "clearRate": 38,
-  "centerOk": false,
-  "botHeight": 178,
+  "measured": "Hard",
+  "clearRate": 13,
+  "centerOk": true,
+  "botHeight": 169,
   "objects": [
+   "rollingpin",
    "shoebox",
-   "candle",
-   "cooler",
-   "book",
-   "flipflop",
-   "cooler",
-   "flipflop",
-   "shoebox"
+   "crate",
+   "thermos",
+   "toolbox",
+   "brick",
+   "lego",
+   "log"
   ],
-  "rerolls": 2,
-  "best": 179
+  "rerolls": 30,
+  "best": 110
  },
  {
   "day": 180,
@@ -4124,20 +4124,20 @@
   "target": "Medium",
   "measured": "Medium",
   "clearRate": 38,
-  "centerOk": false,
-  "botHeight": 102,
+  "centerOk": true,
+  "botHeight": 65,
   "objects": [
+   "lantern",
+   "butter",
+   "amp",
+   "cookietin",
+   "block",
    "flipflop",
-   "shoebox",
-   "crate",
-   "cooler",
-   "cooler",
-   "flipflop",
-   "bucket",
-   "book"
+   "plates",
+   "candle"
   ],
-  "rerolls": 25,
-  "best": 155
+  "rerolls": 7,
+  "best": 121
  },
  {
   "day": 181,
@@ -4146,20 +4146,20 @@
   "theme": "Summer dreaming",
   "target": "Hard",
   "measured": "Hard",
-  "clearRate": 13,
-  "centerOk": true,
-  "botHeight": 179,
+  "clearRate": 17,
+  "centerOk": false,
+  "botHeight": 78,
   "objects": [
-   "book",
+   "surfboard",
+   "pillow",
+   "castle",
+   "brick",
+   "dice",
+   "toychest",
    "cooler",
-   "candle",
-   "bucket",
-   "cooler",
-   "log",
-   "shoebox",
-   "lantern"
+   "plank"
   ],
-  "rerolls": 9,
-  "best": 177
+  "rerolls": 2,
+  "best": 103
  }
 ]
